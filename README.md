@@ -1,8 +1,8 @@
 # Kiendle — Đọc Sách, Truyện Tranh & Nghe Sách Nói AI cho Android
 
-> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.40.1)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
+> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
 
-[![Tải APK mới nhất (v2.40.1)](https://img.shields.io/badge/📥_Tải_APK_mới_nhất_(v2.40.1)-EA580C?style=for-the-badge)](https://github.com/dearboy9x9/Kiendle-Releases/releases/latest)
+[![Tải APK mới nhất](https://img.shields.io/github/v/release/dearboy9x9/Kiendle-Releases?label=T%E1%BA%A2I%20APK%20M%E1%BB%9AI%20NH%E1%BA%A4T&color=E65100&style=for-the-badge)](https://github.com/dearboy9x9/Kiendle-Releases/releases/latest)
 [![Lấy API Key Giọng AI Miễn Phí](https://img.shields.io/badge/🎙️_Lấy_API_Key_Giọng_AI_Miễn_Phí-2563EB?style=for-the-badge)](https://aistudio.google.com/apikey)
 
 ---
@@ -22,37 +22,36 @@
 ## ✨ Tính năng nổi bật
 
 ### 📖 Đọc sách mọi định dạng
-- **Hỗ trợ trọn bộ định dạng:** EPUB, PDF, PRC/MOBI/AZW3, TXT, FB2, DOCX và truyện tranh CBZ/ZIP, chạy mượt ngay cả với file dài hàng chục MB.
-- **Đọc & nghe sách PDF scan:** Tự nhận diện chữ bằng OCR (offline hoặc Gemini AI) và tự động sửa lỗi font tiếng Việt cũ (VNI/TCVN3) về chữ chuẩn.
-- **Cảm giác như sách giấy:** Chuyển đổi linh hoạt giữa chế độ cuộn dọc và lật trang 2D vật lý có tiếng giấy sột soạt, hỗ trợ lật trang bằng phím âm lượng.
-- **Thoải mái mọi lúc, mọi tư thế:** Thước dẫn dòng kéo được bằng cả 2 tay, 10 phông chữ tiếng Việt chuẩn đẹp, 7 giao diện sáng/tối bảo vệ mắt và chỉnh độ sáng ngay trên trang đọc.
+- **Hỗ trợ trọn bộ định dạng:** Mở mượt EPUB, PDF, PRC/MOBI/AZW3, TXT, FB2, DOCX và truyện tranh CBZ/ZIP, kể cả file nặng hàng chục MB.
+- **PDF scan & OCR nối câu thông minh:** Tự nhận diện chữ bằng OCR, ghép liền câu bị ngắt dòng và tự sửa lỗi font tiếng Việt cũ (VNI/TCVN3).
+- **Cảm giác như sách giấy:** Chuyển đổi linh hoạt giữa cuộn dọc và lật trang 2D vật lý có tiếng giấy sột soạt, hỗ trợ lật trang bằng phím âm lượng.
+- **Êm mắt mọi tư thế:** Thước dẫn dòng kéo bằng 2 tay, 10 phông chữ tiếng Việt chuẩn đẹp, 7 nền sáng/tối và chỉnh độ sáng ngay trên trang đọc.
 
 ### 🎙️ Nghe sách nói AI tiếng Việt
-- **3 nguồn giọng đọc linh hoạt:** **Gemini AI** diễn cảm theo thể loại sách, **Edge TTS miễn phí** (Hoài My & Nam Minh — nghe ngay không cần API Key, tự động dự phòng khi hết lượt Gemini) và **Google Offline**.
-- **Nghe thả ga với nhiều API Key miễn phí:** Tự động xoay vòng nhiều API Key để nghe liên tục nhiều giờ, kèm nút **Kiểm tra Key** 1 chạm và nút **Tạo lại audio đoạn này**.
-- **Nghe nền & hẹn giờ ngủ tiện lợi:** Phát ổn định khi tắt màn hình, tua ±10 giây ngay trên màn hình khóa/tai nghe Bluetooth và hẹn giờ tắt êm ái.
-- **Xuất & Lưu file Audio nghe offline trọn đời:** Tùy chọn xuất theo chương, khoảng trang hoặc cả cuốn, có ước tính dung lượng và tạm dừng/tiếp tục dễ dàng.
+- **Giọng AI Gemini 3.8 & Edge TTS miễn phí:** 11 phong cách giọng kể theo thể loại cùng giọng Edge TTS (Hoài My, Nam Minh) nghe ngay không cần API Key.
+- **Đọc phân vai Kể / Nam / Nữ:** Tự tách lời kể và hội thoại, nhận diện nhân vật bằng AI chạy ngầm cùng từ điển nhân vật 1 chạm (dùng thử miễn phí 1 chương/ngày).
+- **Nghe nền & Hẹn giờ ngủ thông minh:** Phát ổn định khi tắt màn hình, tua ±10 giây trên màn hình khóa/tai nghe và hỗ trợ hẹn giờ lặp lại hoặc dừng khi kết thúc chương.
+- **Xưởng Audio tải nền 2 tầng:** Tải nhiều chương chạy ngầm qua Wi-Fi, lưu trữ 2 tầng (Kho Pro không giới hạn + Bộ nhớ đệm tự dọn) và xuất MP3/M4A/M4B nghe offline trọn đời.
 
-### 📚 Kho sách & Cloud thông minh
-- **Tab Kho Cloud (Google Drive):** Duyệt và tìm kiếm tức thì kho 13.000+ file sách trên Drive mà không cần tải trước về máy.
-- **Quét nhanh thư mục máy:** Liên kết thư mục sẵn có để tự động thêm sách mới, phân nhóm theo thư mục và giữ nguyên tên tiếng Việt có dấu.
-- **Trang chủ 3 tầng gọn gàng:** Nổi bật thẻ **Đang đọc gần đây**, chuyển nhanh giữa chế độ danh sách và kệ sách lưới 3–4 cột, tự trích xuất hoặc đổi ảnh bìa.
-- **Quản lý an toàn:** Phân loại theo kệ sách riêng, chống nhập trùng file và có Thùng rác khôi phục trong 30 ngày.
+### 📚 Kho sách & Kệ thể loại thông minh
+- **9 kệ thể loại tự động:** Kệ sách cuộn ngang tự phân loại sách theo 9 thể loại chuẩn, giữ nguyên kệ bạn tự chọn và hỗ trợ tạo kệ riêng.
+- **Kho Cloud & Quét thư mục máy:** Duyệt kho 13.000+ sách trên Google Drive hoặc liên kết thư mục trên máy để tự động thêm sách mới.
+- **Trang chủ 3 tầng gọn gàng:** Nổi bật thẻ **Đang đọc gần đây**, chuyển nhanh giữa danh sách và kệ lưới 3–4 cột, nhấn giữ bìa để thao tác nhanh.
+- **Quản lý an toàn:** Chống nhập trùng file, lọc theo trạng thái đọc và có Thùng rác khôi phục trong 30 ngày.
 
 ### 🛠️ Công cụ cho người mê đọc
-- **Highlight & Ghi chú:** Tô sáng 5 màu, lưu ghi chú theo sách, xem lại nhanh và xuất ra văn bản khi cần.
-- **Từ điển thay thế câu chữ & phát âm:** Tự đổi tên nhân vật, xóa chữ thừa hoặc chỉnh cách phát âm riêng cho giọng đọc AI.
-- **Dịch sách Song ngữ & Đọc bản dịch:** Dịch cả chương sách tiếng Anh / tiếng Trung sang tiếng Việt với 3 chế độ **Bản gốc / Song ngữ / Chỉ tiếng Việt**, lưu đọc offline, dịch nhanh đoạn bôi đen và nghe sách nói trực tiếp trên bản dịch tiếng Việt.
+- **Dịch song ngữ & Đọc liên tục:** Dịch sách Anh/Trung với 3 chế độ **Bản gốc / Song ngữ / Chỉ tiếng Việt**, tự dịch trước chương kế tiếp để nghe tiếng Việt liền mạch.
+- **Highlight, Ghi chú & Từ điển phát âm:** Tô sáng 5 màu, lưu ghi chú theo sách và tùy chỉnh cách đọc tên nhân vật cho giọng AI.
 - **Trợ lý AI X-Ray & Tóm tắt:** Tóm tắt nhanh chương trước và giải thích nhân vật không tiết lộ trước nội dung.
-- **Sao lưu & Cập nhật dễ dàng:** Sao lưu/khôi phục trọn vẹn tiến độ đọc, ghi chú, từ điển và file sách qua Google Drive; tự kiểm tra bản cập nhật mới ngay trong ứng dụng.
+- **Sao lưu & Cập nhật 1 chạm:** Đồng bộ tiến độ đọc, ghi chú, từ điển qua Google Drive và tự kiểm tra bản cập nhật mới ngay trong ứng dụng.
 
 ---
 
 ## 🚀 Cài đặt & Lấy API Key nhanh
 
-1. **Cài đặt APK:** Bấm nút **Tải APK mới nhất (v2.40.1)** ở đầu trang, tải tệp `Kiendle-v...-release.apk` và bấm cài đặt (cho phép cài từ nguồn này nếu máy hỏi).
-2. **Lấy API Key miễn phí (30 giây):** Mở [Google AI Studio](https://aistudio.google.com/apikey), đăng nhập Gmail → bấm **Create API Key** → sao chép mã khóa (không cần thẻ ngân hàng).
-3. **Dán vào Kiendle:** Mở sách → chạm nút **Tai nghe** → chọn **Gemini 3.8 TTS** → dán mã khóa (mỗi khóa 1 dòng, nên dùng 3–5 Gmail riêng để nghe cả ngày) → bấm **Kiểm tra Key** và thưởng thức.
+1. **Cài đặt APK:** Bấm nút **Tải APK mới nhất** ở đầu trang, tải tệp `Kiendle-v...-release.apk` và bấm cài đặt (cho phép cài từ nguồn này nếu máy hỏi).
+2. **Lấy API Key miễn phí (60 giây):** Mở [Google AI Studio](https://aistudio.google.com/apikey), đăng nhập Gmail → bấm **Create API Key** → sao chép mã khóa (không cần thẻ ngân hàng).
+3. **Dán vào Kiendle:** Mở sách → chạm nút **Tai nghe** → chọn **Gemini 3.8 TTS** → dán mã khóa (nên dùng 3–5 Gmail riêng để xoay vòng nghe cả ngày) → bấm **Kiểm tra Key** và thưởng thức.
 4. **Cập nhật sau này:** Vào **Giới thiệu → Kiểm tra cập nhật** ngay trong ứng dụng để lên bản mới mà vẫn giữ nguyên toàn bộ sách và dữ liệu.
 
 <p align="center">
