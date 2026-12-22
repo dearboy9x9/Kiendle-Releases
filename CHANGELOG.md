@@ -2,6 +2,153 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.51.5 — Hỗ trợ Gemini API Key mới (`AQ....`), Mượt hóa thoát màn đọc & Sửa lỗi tải gối đầu
+- **Mới:** Hỗ trợ đầy đủ cả hai định dạng **Gemini API Key** mới (`AQ....`) và cũ (`AIza...`) khi dán nhanh từ bộ nhớ tạm, nhập hàng loạt hoặc kiểm tra key trên toàn ứng dụng.
+- **Cải thiện:** Làm gọn màn **Xuất Sách nói & Gói KDLPack** (tách rõ nhóm **Nguồn giọng** và **Định dạng xuất**, bổ sung giải thích gói **`.kdlpack`**, rút gọn nút **Tách từng chương** không còn cắt chữ).
+- **Cải thiện:** Đồng bộ toàn bộ nút lựa chọn sang kiểu nút chuẩn nổi bật, dễ nhìn (bao gồm hàng **Tắt / 1 ch / 2 ch / 3 ch / 5 ch** ở tab **Tải ngầm** và bảng **Hẹn giờ ngủ**) và thống nhất cách gọi **key** cho API Key trên toàn ứng dụng.
+- **Sửa lỗi:** Xóa triệt để hiện tượng giật thanh trạng thái khi quay về Trang chủ từ màn đọc sách, giúp hiệu ứng chuyển cảnh mượt mà hoàn toàn.
+- **Sửa lỗi:** Chống lặp chữ **Chương** trên tiêu đề chương (ví dụ `Chương 5446 · Chương 5560: ...`) đồng bộ ở thẻ **Đang đọc gần đây**, màn đọc sách, Mục lục, Kho Audio và thông báo phát nhạc.
+- **Sửa lỗi:** Khắc phục tính năng **Tự động tải gối đầu N chương kế tiếp** chỉ kiểm tra đúng N chương trước mặt, bỏ qua ngay các chương đã có sẵn audio offline và dừng êm khi hết lượt trong ngày (không làm phiền bằng thông báo lỗi).
+
+## v2.51.4 — Highlight Karaoke từng chữ, Gói sách nói KDLPack & Mượt hóa toàn bộ menu
+- **Mới:** Thêm chế độ **Highlight từng chữ kiểu Karaoke** với 3 lựa chọn (**Theo đoạn**, **Nền kép**, **Chỉ từng chữ**) hỗ trợ cả 3 giọng đọc và cân chỉnh màu sắc rõ đẹp trên cả 7 nền đọc.
+- **Mới:** Hỗ trợ xuất và nhập gói **`.kdlpack`** đóng gói trọn bộ sách gốc, toàn bộ audio chương đã tải và từ điển đi kèm để chia sẻ sang máy khác đọc & nghe khớp chữ ngay không cần tải lại.
+- **Mới:** Nâng cấp chất giọng **Mặc định** của Gemini thành **Tự động** theo đúng thể loại sách mà không tốn thêm lượt đọc, áp dụng đồng bộ từ nghe trực tiếp tới hàng đợi tải và xuất audio.
+- **Cải thiện:** Thêm hiệu ứng bung/thu lò xo mềm, bo góc êm mắt cho toàn bộ menu phụ, hộp thoại và tự động cuộn mượt hiển thị trọn nội dung mỗi khi bấm mở rộng mục xổ xuống.
+- **Sửa lỗi:** Khắc phục triệt để lỗi dừng âm thanh offline khi chuyển ứng dụng, tự phát tiếp sau thông báo ngắn và luôn đồng bộ đúng nút Phát/Tạm dừng.
+- **Sửa lỗi:** Tự động nhảy ngay tới đúng trang hoặc đúng đoạn đang nghe mỗi khi bạn quay lại ứng dụng ở cả chế độ Lật trang và Cuộn dọc.
+
+## v2.51.3 — Mở khóa Phân vai Edge TTS miễn phí, Quét lỗi sách AI & Chuyển cảnh mượt mà
+- **Mới:** Mở khóa **Đọc phân vai Edge TTS** hoàn toàn **miễn phí không giới hạn** cho mọi người dùng (chế độ **Gemini 3.8 Phân vai** và **Tùy chỉnh giọng đọc** vẫn thuộc **Kiendle Pro**).
+- **Mới:** Thêm công cụ **Quét lỗi AI** ngay trong **Từ điển thay thế** giúp tự động tìm và gợi ý xóa quảng cáo, watermark lặp chương, lỗi font và rác HTML/URL để bạn duyệt chọn nhanh mà không sửa tệp sách gốc.
+- **Cải thiện:** Nhận diện chuẩn xác hội thoại gạch đầu dòng tiếng Việt (`-`, `–`, `—`) ngay từ những dòng đầu chương và đệm đọc trước song song 4 lượt thoại giúp nghe phân vai **Edge TTS** liền mạch, hết khựng.
+- **Cải thiện:** Thêm dải mờ chuyển sắc cạnh dưới cho **Trình phát thu gọn nổi** bám theo cả 7 chủ đề nền đọc và làm mượt hiệu ứng trượt ngang khi mở truyện hay quay lại thư viện, không còn nháy nền.
+- **Cải thiện:** Làm mới thẻ **Đang đọc gần đây** với bìa lớn sắc nét, hiển thị tên chương đang đọc, thanh tiến độ gọn và nút **Đọc tiếp** dễ bấm hơn.
+- **Sửa lỗi:** Khắc phục lỗi 3 nút lọc (**Tất cả**, **Cả Đọc & Nghe TTS**, **Chỉ khi Nghe TTS**) bị bóp mất chữ trong **Từ điển thay thế**.
+
+## v2.51.2 — Tối ưu xoay vòng API Key, Nghe đọc mượt mà & Tinh chỉnh giao diện thực tế
+- **Cải thiện:** Phân bổ tự động các API Key khác nhau khi vừa nghe trực tiếp vừa tải trước, giảm nghẽn và tăng độ ổn định liên tục.
+- **Cải thiện:** Giới hạn chặt số lượt dùng mỗi key theo đúng chu kỳ làm mới trong ngày (15:00 giờ Việt Nam), tránh gọi quá lượt và tự hoàn lại lượt nếu rớt mạng cục bộ.
+- **Cải thiện:** Tự nhận diện đúng key tạm nghẽn ngắn (tự mở lại sau khoảng 1 phút) với key đã dùng hết lượt trong ngày để không khóa oan key còn dùng được.
+- **Cải thiện:** Tách hoàn toàn hạn mức tính năng văn bản (Dịch thuật, Tra cứu X-Ray, Đạo diễn phân vai, Từ điển nhân vật) khỏi hạn mức giọng đọc AI — key hết lượt đọc vẫn dịch sách và tra cứu bình thường.
+- **Cải thiện:** Nâng cấp thanh lọc **Thư viện** trượt lò xo êm tay, đồng bộ toàn bộ nút chọn ở **PDF/OCR**, **Xuất Audio** và thêm lớp phủ mờ dần đỉnh/đáy màn hình đọc giúp chữ không bao giờ đè lên đồng hồ hay pin.
+- **Cải thiện:** Thu gọn danh sách **Gemini API Key** về 1 hàng gọn đẹp, cân chỉnh nút trong **Kho Audio** không còn cắt biểu tượng và làm gọn **Hướng dẫn lấy Key miễn phí**.
+- **Cập nhật:** **Chất giọng tùy chỉnh** giờ là tính năng **Kiendle Pro** — người dùng miễn phí vẫn có thể mở nhập thử trước khi nâng cấp.
+- **Sửa lỗi:** Tự động sửa lỗi hiển thị chữ `đ/Đ` (bị biến thành `ñ/Ñ`, `ð/Ð`) trên tệp sách cũ tải từ mạng và cải thiện thao tác ẩn bàn phím khi thêm/sửa quy tắc thay thế.
+
+## v2.51.1 — Đồng bộ giao diện toàn ứng dụng, Thước dẫn dòng 7 chủ đề & Chuẩn hóa bộ nhớ đệm sách nói
+- **Cải thiện:** Đồng bộ thanh chuyển tab trượt mượt ở cả 3 màn hình (**Thư viện / Sách nói / Kho Cloud**, **Hàng đợi / Kho Audio / Tải ngầm**, **Mục lục / Trích dẫn / Dấu trang**) với màu đang chọn nổi bật, dễ nhận diện.
+- **Cải thiện:** Thống nhất kiểu dáng, kích thước và màu chọn của toàn bộ nút lựa chọn ở **Cài đặt**, **Cài đặt giọng đọc**, **Hàng đợi sách nói** và bộ lọc thư viện.
+- **Cải thiện:** Làm mới thanh tiêu đề và thanh điều khiển cuối trang đọc sách thành cặp thẻ nổi bo góc đối xứng, nền đặc không xuyên chữ và thay thanh kéo chương bằng vạch tiến trình mảnh gọn tránh chạm nhầm.
+- **Cải thiện:** Tối ưu màu sắc **Thước dẫn dòng** riêng cho cả 7 chủ đề nền đọc, giữ độ đậm rõ nét ngay cả khi buông tay.
+- **Sửa lỗi:** Đồng bộ chính xác dung lượng **Bộ nhớ đệm sách nói** giữa màn hình **Cài đặt** và tab **Sách nói**, tự cập nhật ngay sau khi tải hoặc dọn dẹp.
+
+## v2.51.0 — Đọc phân vai thông minh theo ngữ cảnh & Thanh điều khiển nổi kính mờ mượt mà
+- **Mới:** **Đọc phân vai** nâng cấp nhận diện đúng người nói và cảm xúc tự nhiên theo từng thể loại (tiên hiệp, ngôn tình, hội thoại nhiều lượt) và tự ghi nhớ nhân vật xuyên suốt chương.
+- **Mới:** Tự động giữ giọng kể liền mạch cho câu trích dẫn, danh ngôn trong sách kỹ năng/kinh doanh, chỉ đổi giọng khi có đối thoại trực tiếp giữa nhân vật.
+- **Mới:** Làm mới thanh điều khiển cuối trang sách và **Trình phát sách nói thu gọn** thành thanh nổi kính mờ bo tròn êm mắt, chuyển trạng thái mượt mà theo cả 7 chủ đề nền đọc.
+- **Cải thiện:** Nâng cấp thanh chuyển tab ở **Mục lục / Trích dẫn / Dấu trang** và **Hàng đợi / Kho Audio / Tải ngầm** với hiệu ứng trượt mượt, chạm êm tay và không cắt chữ khi bật cỡ chữ lớn.
+
+## v2.50.0 — Cài đặt gọn 3 nhóm, Đọc phân vai thông minh hơn & Giao diện êm mắt
+- **Mới:** Sắp xếp lại màn hình **Cài đặt & Ứng dụng** thành 3 nhóm rõ ràng (**Cài đặt chung & Đọc sách**, **Bộ nhớ & Đồng bộ**, **Giới thiệu & Hướng dẫn**), bổ sung **Chính sách quyền riêng tư** và **Liên hệ hỗ trợ**.
+- **Cải thiện:** Làm gọn các tùy chọn hẹn tự đóng và giới hạn bộ nhớ đệm trên cùng 1 hàng, bỏ lối tắt trùng lặp trong **Công cụ & Cài đặt** và dùng ngôn ngữ thân thiện, dễ hiểu hơn.
+- **Cải thiện:** **Đọc phân vai** nhận diện đúng nhân vật nói hơn khi có nhiều tên trong câu, ưu tiên gợi ý giọng sau lời thoại, giữ giọng nữ tự nhiên hơn và tự viết hoa đẹp tên trong **Từ điển nhân vật**.
+- **Cải thiện:** Giao diện giấy cũ dịu mắt, khắc phục màu chữ thanh trạng thái ở **Chế độ tối**, hiển thị đồng nhất số chương trong **Kho Audio** và thêm nút thử lại ngay chương lỗi trong **Hàng đợi**.
+- **Sẵn sàng phát hành:** Tách riêng bản cài đặt trực tiếp và bản Google Play gọn nhẹ, tuân thủ đầy đủ chính sách cửa hàng ứng dụng.
+
+## v2.47.5 — Ổn định đọc EPUB khi chuyển ứng dụng, Tiết kiệm API Key & Nghe phân vai hết khựng
+- **Sửa lỗi:** Tự động mở lại sách **EPUB** mượt mà khi quay lại từ ứng dụng khác, khắc phục triệt để lỗi đóng tệp bất ngờ giữa chừng.
+- **Tối ưu:** **Tải ngầm thông minh** tự tạm nhường đường khi bạn đang nghe sách nói trực tiếp và hủy ngay các lượt nạp chương cũ khi bạn nhảy chương, đổi giọng hoặc dừng nghe để không lãng phí API Key.
+- **Cải thiện:** **Đọc phân vai Edge TTS** gộp gọn các câu thoại quá ngắn và luôn nạp trước 2 lượt kế tiếp, xóa bỏ tình trạng khựng chờ lâu giữa các lời thoại.
+- **Cải thiện:** **Gemini 3.8 Phân vai** tự cứu tức thì nhiều tầng khi một đoạn bị bộ lọc chặn (đơn giọng Gemini → Edge đơn giọng tối đa 6 giây → Google Offline tức thì) rồi tự quay lại Gemini ở đoạn sau, không còn khoảng lặng dài.
+- **Gọn gàng:** Tự động dọn báo cáo lỗi cũ từ các phiên bản trước khi cập nhật ứng dụng để nhật ký hỗ trợ luôn sạch và chính xác.
+
+## v2.47.4 — Sửa triệt để Đọc phân vai 3 động cơ & Phân vai Google Offline miễn phí không giới hạn
+- **Sửa lỗi:** Khắc phục triệt để lỗi lặp lại đoạn cũ khi nghe phân vai **Edge TTS** và nạp trước đoạn kế tiếp ngay lúc bắt đầu phát.
+- **Cải thiện:** **Gemini 3.8 Phân vai** tự tạm dừng xoay vòng giọng, đảm bảo 2 giọng luôn khác nhau, nạp trước song song 2 đoạn trên 2 khóa và tự cứu sau ~22 giây để không còn im lặng kéo dài.
+- **Mới:** **Phân vai Google Offline** hoàn toàn **miễn phí không giới hạn**, nhãn giọng gọn đẹp và chạm trực tiếp vào từng giọng để nghe thử nhanh ~2 giây.
+- **Cập nhật:** Bản miễn phí dùng thử phân vai **Edge & Gemini AI** tối đa **1 chương hoặc 10 phút/ngày** (có nút chuyển nhanh sang Google Offline miễn phí); tự đính kèm nhật ký giọng đọc trong nút **Copy nhật ký lỗi gần nhất**.
+
+## v2.47.3 — Tìm kiếm mượt 5.000+ sách, Phân vai Google Offline & Giao diện gọn đẹp
+- **Mới:** Hỗ trợ **Đọc phân vai (Kể / Nam / Nữ)** ngay trên giọng **Google Offline** cài sẵn trên máy (không cần mạng hay API Key).
+- **Mới:** Hiển thị dấu hiệu **tai nghe tích xanh** trong bảng **Mục lục** cho mọi chương đã tải hoặc đệm sẵn sách nói offline.
+- **Cải thiện:** Tìm kiếm kho 5.000+ sách tiếng Việt không dấu phản hồi tức thì, hết khựng phím; tăng tốc phát phân vai **Edge TTS** và giữ **Gemini 3.8** ổn định hơn (kèm lưu ý rõ mức dùng lượt Key).
+- **Cải thiện:** Tối ưu giao diện khi máy bật cỡ chữ lớn (không còn cắt chữ tab **Kho Cloud** hay lệch số lượng sách trên kệ) và làm gọn **Cài đặt hiển thị** (luôn tự động nối mượt dòng ngắt giữa câu).
+
+## v2.47.2 — Hẹn giờ ngủ lặp lại, Gọn cài đặt giọng đọc & Phân vai thông minh hơn
+- **Mới:** Bảng **Hẹn giờ ngủ** nâng cấp theo phút hoặc số chương (có nhập tùy chỉnh), thêm tùy chọn **Kết thúc chương khi hết giờ** và **Tự hẹn giờ lại mỗi lần phát**.
+- **Mới:** Thêm mục **Gợi ý nhân vật trong chương** ngay trong **Từ điển nhân vật** để chọn nhanh giọng Nam / Nữ chỉ với 1 chạm, kết hợp tự nhận diện giới tính nhân vật chính xác hơn.
+- **Cải thiện:** Làm gọn thẻ **Gemini API Key** (tự ẩn hướng dẫn 60 giây khi đã có từ 2 khóa, đánh dấu màu cảnh báo khi khóa hết lượt), gom 5 công tắc nâng cao vào **Tùy chọn thêm** và thêm nút `(i)` giải thích + lưu ý `x2 lượt Key` cho chế độ **Đầy đủ 3 vai**.
+- **Cải thiện:** Xoay vòng API Key cân bằng đều hơn xuyên suốt các phiên đọc, phát **Edge TTS** phân vai nhanh mượt hơn và giữ **Gemini 3.8** ổn định hơn khi đọc chương nhiều hội thoại.
+
+## v2.47.1 — Sửa lỗi Đọc phân vai Gemini 3.8 & Tinh chỉnh giao diện chọn giọng
+- **Sửa lỗi:** Khắc phục triệt để lỗi không phát được giọng **Đọc phân vai** trên **Gemini 3.8** (kể cả nút **Nghe thử phân vai** và khi đọc chương truyện).
+- **Cải thiện:** Lọc sẵn danh sách giọng **Nam** và giọng **Nữ** đúng theo giới tính khi chọn vai hội thoại (giữ đủ mọi giọng cho **Giọng kể chuyện**).
+- **Cải thiện:** Làm gọn thẻ quản lý **Gemini API Key**, chỉ giữ thẻ **Hướng dẫn lấy Key miễn phí (60 giây)** mới nhất.
+
+## v2.47.0 — Đọc phân vai đa giọng & Hướng dẫn lấy Key 60 giây
+- **Mới:** Chế độ **Đọc phân vai (Kể / Nam / Nữ)** tự tách lời kể và hội thoại nhân vật Nam, Nữ cho cả **Gemini 3.8** và **Edge TTS** miễn phí (kèm 2 chế độ phối giọng Gemini và nút **Nghe thử phân vai** 5 giây).
+- **Mới:** **Từ điển nhân vật theo từng cuốn truyện** cho phép thêm, đổi giới tính Nam/Nữ hoặc xóa nhân vật trong 1 chạm để giọng đọc phân vai chuẩn xác hơn.
+- **Mới:** Người dùng miễn phí được **dùng thử Đọc phân vai 1 chương/ngày** (làm mới mỗi ngày); thành viên **Kiendle Pro** nghe phân vai không giới hạn.
+- **Mới:** Tích hợp **Hướng dẫn lấy Gemini API Key miễn phí (60 giây)** với 4 bước dễ hiểu, nút mở nhanh Google AI Studio và nút **Dán & Kiểm tra ngay** từ bộ nhớ tạm.
+
+## v2.46.2 — 11 chất giọng theo thể loại, OCR mượt câu & Tối ưu Kho Audio
+- **Mới:** Bổ sung **11 chất giọng Gemini 3.8** tinh chỉnh sẵn đồng bộ với 9 kệ thể loại (cùng 2 giọng kể **Hài hước** và **Sắc hiệp / Quyến rũ**), tự động chọn chất giọng hợp kệ cho từng cuốn sách.
+- **Mới:** Tự động ghép liền mạch các dòng bị ngắt giữa câu và từ tiếng Anh bị gạch nối khi nhận diện chữ **PDF / OCR**, giúp đọc, dịch và nghe sách nói trôi chảy hơn.
+- **Cải thiện:** Hiển thị trực tiếp số lượt **Gemini** còn lại hôm nay và sau khi tải ngay trong bảng Xuất sách nói, gọn gàng không trùng lặp dung lượng.
+- **Cải thiện:** Thêm nút hướng dẫn `(i)` giải thích **Bộ nhớ đệm** ở mọi màn hình, sửa lỗi cắt chữ trên nhãn đệm và đổi nhãn nút tải Hàng đợi rõ theo phạm vi chọn.
+- **Sửa lỗi:** Cải thiện đồng bộ vị trí bôi sáng khi nghe nền và tối ưu độ ổn định khi phát, chuyển chương sách nói offline.
+
+## v2.46.1 — Sửa bộ đếm Kho Audio, Giọng AI ổn định & Hạn mức tải offline
+- **Sửa lỗi:** Hiển thị đầy đủ và chính xác số chương cùng thời lượng sách nói trong **Kho Audio**, bao gồm cả các chương đã tải từ phiên bản cũ.
+- **Cải thiện:** Làm gọn mục cài đặt giọng **Gemini 3.8** và tự động chuyển dự phòng êm ái khi máy chủ bận.
+- **Cập nhật:** Bản miễn phí tải offline tối đa **10 chương/ngày** (làm mới mỗi ngày) và hiển thị số lượt còn lại; **nghe trực tuyến vẫn hoàn toàn không giới hạn**.
+- **Sửa lỗi:** Giữ nguyên **Thể loại (Gom theo kệ)** làm sắp xếp mặc định ở Trang chủ và bảo toàn lựa chọn sắp xếp của bạn qua các bản cập nhật.
+
+## v2.46.0 — Tối ưu trải nghiệm Sách nói & Hàng đợi thông minh
+- **Mới:** Tự động ghi nhớ nguồn giọng, định dạng (MP3 / M4A / M4B), chất lượng MP3 và kiểu đóng gói bạn chọn gần nhất khi mở lại bảng Xuất file.
+- **Mới:** Đánh dấu rõ các chương đã tải/đệm màu xanh kèm bộ lọc **Tất cả / Chưa tải / Đã tải** trong mục chọn khoảng theo Mục lục.
+- **Mới:** Tùy chọn **10 chương tiếp theo** tự trượt qua các chương đã tải để chọn 10 chương chưa tải kế tiếp và hiển thị rõ dải chương sẽ tải.
+- **Mới:** Thêm mục **Xem chi tiết / Thu gọn** ngay trên thẻ tiến trình xuất sách nói ở cả Trình đọc và Trang chủ để theo dõi trạng thái từng chương và thời gian còn lại.
+- **Mới:** Chạm vào từng cuốn sách trong **Kho Audio** để xem danh sách chương kèm thanh tìm kiếm, bộ lọc và nút phát, tải hoặc xóa từng chương.
+- **Mới:** Thay danh sách chọn sách trong **Hàng đợi** bằng bảng tìm kiếm hỗ trợ gõ tiếng Việt không dấu, ưu tiên sách mới đọc lên đầu.
+- **Mới:** Thêm nút **Đóng gói lại (0 tốn API)** trong **Kho Audio** để gộp hoặc chuyển các chương đã tải sang file **M4B / M4A / MP3** trực tiếp trên máy mà không tốn thêm lượt đọc.
+- **Sửa lỗi:** Khắc phục triệt để lỗi ngừng đọc khi hết chương — tự động chuyển mượt sang chương tiếp theo ngay cả khi tắt màn hình.
+- **Cải thiện:** Cho phép chọn và **Thêm vào hàng chờ** xuất nhiều cuốn sách nối tiếp nhau mà không còn khóa giao diện khi một cuốn khác đang xuất.
+- **Cải thiện:** Tự động thử lại, chuyển mô hình dự phòng và dịch trước 2 trang kế tiếp cho PDF khi **Tự dịch liên tục**, kèm nút **Thử lại** 1 chạm và tự tạm dừng đọc nếu trang chưa dịch xong.
+
+## v2.45.1 — Sửa lỗi mở sách Android 17, Đồng bộ TTS chạy nền & Gọn thanh đọc sách
+- **Sửa lỗi nghiêm trọng:** Khắc phục triệt để lỗi văng ứng dụng khi mở sách trên bản phát hành chính thức (đặc biệt trên Android 17).
+- **Sửa lỗi:** Đồng bộ tức thì vị trí đọc khi nghe sách nói chạy nền tắt màn hình — mở lại ứng dụng tự nhảy đúng chương/trang đang nghe và bấm Phát tiếp tục đúng vị trí mới thay vì đọc lại từ đầu.
+- **Cải thiện:** Làm gọn thanh tiêu đề trình đọc sách (chỉ giữ Quay lại, Tên sách/chương rộng rãi, Dấu trang và menu `⋮` không trùng lặp mục) và đổi nhãn điều hướng phía dưới thành **Chương trước / Chương sau** (hoặc **Trang trước / Trang sau** cho PDF).
+
+## v2.45.0 — Lưu trữ Sách nói 2 tầng, Mục lục chọn khoảng & Tự dịch đọc liên tục
+- **Mới:** Chia lưu trữ sách nói thành 2 tầng thông minh — Kho offline Pro không giới hạn (không tự xóa) và Bộ nhớ đệm cuộn tự dọn sách cũ (80 MB bản Free, 500 MB bản Pro).
+- **Mới:** Nâng cấp bảng Xuất & Tải sách nói với 4 phạm vi (thêm **10 chương tiếp theo** miễn phí, **Cả cuốn sách** ưu tiên tải quanh chương đang nghe, **Khoảng tùy chọn** chọn trực tiếp trên Mục lục).
+- **Mới:** Hiển thị ước tính dung lượng trực tiếp theo định dạng/chất lượng và nút hướng dẫn `(i)` dễ hiểu cho từng tùy chọn xuất MP3 / M4A / M4B.
+- **Mới:** Chế độ **Tự dịch & Đọc liên tục** xuyên trang/chương: tự dịch trước chương kế tiếp và giữ giọng đọc tiếng Việt mượt mà không cần bấm lại.
+- **Cải thiện:** Đổi tên tính năng tận dụng lượt miễn phí trong ngày sang **Tải ngầm thông minh** kèm hướng dẫn dễ hiểu ở mọi màn hình.
+
+## v2.44.0 — Kệ sách Thể loại chuẩn Pro, Tự phân loại 3 tầng & Sắp xếp Tiến độ 2 chiều
+- **Mới:** Ra mắt **Kệ sách cuộn ngang theo Thể loại** phong cách Apple Books với **9 Kệ thể loại chuẩn** (hỗ trợ tạo thêm Kệ riêng, ẩn kệ trống, `Chưa phân loại` xếp cuối cùng), kèm nút **Xem tất cả >** mở lưới dọc đầy đủ và tiêu đề nhóm thoáng mắt cho chế độ Danh sách.
+- **Mới:** **Tự động phân loại thể loại 3 tầng** ngay khi nhập sách và qua nút **Tự phân loại sách chưa có kệ** (quét Metadata/Thư mục 0 ms → Từ điển từ khóa Việt/Anh theo nội dung mở đầu → Tùy chọn AI Gemini gộp tối đa 25 cuốn/lượt), khóa an toàn không bao giờ ghi đè thể loại bạn đã tự chọn bằng tay.
+- **Mới:** Nâng cấp menu **Sắp xếp** với mặc định **Thể loại (Gom theo kệ)** cho chế độ Lưới và **Tiến độ đọc 2 chiều thông minh** (bấm lần 1 xếp `↓ Cao → Thấp`, bấm lần 2 đảo ngay `↑ Thấp → Cao`).
+- **Cải thiện:** Làm sạch hoàn toàn mặt bìa sách (gỡ hình tròn `%` và nút `⋮` che chữ, thay bằng **thanh tiến độ siêu mảnh sát mép dưới** khi đã đọc > 0%) và chuyển sang **nhấn giữ bìa sách** để mở bảng thao tác nhanh (Đổi thể loại / Tạo kệ mới, Tải Audio, Đánh dấu trạng thái, Xóa sách).
+
+## v2.43.0 — Audiobook Studio, Thu hoạch Quota 15:00 & Kiendle Pro Ed25519
+- **Mới:** Ra mắt tab **Sách nói (Audiobook Studio)** với **Hàng đợi tải đa chương** chạy nền bền bỉ (chọn chương lẻ, dải chương `Từ X → Y` hoặc tải N chương tiếp theo), hỗ trợ **Gemini 3.8 TTS**, **Edge TTS** miễn phí, tái sử dụng 100% cache sẵn có và tự nhận bản dịch tiếng Việt.
+- **Mới:** **Nghe ngay chương đã tải xong** trong khi các chương kế tiếp vẫn đang tải ngầm; **Thư viện Sách nói Offline** gom theo từng đầu sách (ảnh bìa, số chương, thời lượng, dung lượng MB), hỗ trợ **Phát liên tục kiểu Podcast**, **Xuất MP3/M4B** và xóa audio riêng từng sách (miễn trừ giới hạn cache 80 MB).
+- **Mới (Pro):** **Sổ cái Quota từng Key** chuẩn múi giờ `America/Los_Angeles` (tự ngủ đông key 429 tới sau mốc reset 5 phút) và **Tự động thu hoạch Quota dư trước giờ Reset** (15:00 mùa đông / 14:00 mùa hè) qua Wi-Fi khi pin > 20% hoặc đang sạc, tùy chọn chừa lại X lượt dự phòng.
+- **Mới (Pro):** **Tự động tải gối đầu N chương kế tiếp** khi nghe xong 1 chương và tùy chọn **Tự xóa audio chương đã nghe sau 24 giờ**.
+- **Nâng cấp:** Hoàn thiện hệ thống bản quyền **Kiendle Pro Ed25519 Offline** (mã gọn `KDL1-...`, dán 1 chạm, đổi/xóa mã, bảng so sánh Free vs Pro); bản Free tải offline thủ công tối đa 3 chương lẻ/ngày.
+
+## v2.42.0 — Xuất file MP3 (LAME) & Audiobook M4B kèm ảnh bìa (Pro)
+- **Mới (Pro):** Xuất sách nói chuẩn **`.mp3`** tương thích USB ô tô, loa thẻ nhớ và mọi máy nghe nhạc — ghép trực tiếp nguồn **Edge TTS** không nén lại và hỗ trợ mã hóa **LAME MP3** (64 / 96 / 128 kbps CBR) cho **Gemini 3.8**.
+- **Mới (Pro):** Xuất nhanh **`.m4a`** và gộp nhiều chương thành 1 tệp Audiobook **`.m4b`** có 0,8 giây nghỉ giữa chương cùng bảng mục lục chương (Chapter Markers).
+- **Mới (Pro):** Tự động nhúng **ảnh bìa sách** và đầy đủ thẻ **ID3v2 / MP4** (Tên sách, Tên chương, Tác giả, Số thứ tự chương), lưu gọn vào `Music/Kiendle/<Tên Sách>/`.
+- **Mới:** Tích hợp hệ thống kích hoạt **Kiendle Pro** xác thực ngoại tuyến ngay trong ứng dụng.
+- **Cải thiện:** Tối ưu dung lượng và tăng cường bảo vệ bản phát hành chính thức.
+
 ## v2.40.1 — Sửa giọng đọc Edge TTS & Thước dẫn dòng êm mắt hơn
 - **Sửa lỗi:** Khắc phục triệt để lỗi giọng đọc **Edge TTS miễn phí** tải lâu rồi không phát tiếng; tự động chuyển máy chủ dự phòng và báo lỗi rõ ràng nếu mất mạng.
 - **Sửa lỗi:** Thước dẫn dòng giữ nguyên vị trí khi lật trang hoặc chuyển chương trên mọi định dạng sách (EPUB, TXT, PDF), không còn tự nhảy lên đầu trang.
