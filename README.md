@@ -1,6 +1,6 @@
 # Kiendle — Đọc Sách, Truyện Tranh & Nghe Sách Nói AI cho Android
 
-> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.51.6)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
+> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.51.7)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
 
 [![Tải APK mới nhất](https://img.shields.io/github/v/release/dearboy9x9/Kiendle-Releases?label=T%E1%BA%A2I%20APK%20M%E1%BB%9AI%20NH%E1%BA%A4T&color=E65100&style=for-the-badge)](https://github.com/dearboy9x9/Kiendle-Releases/releases/latest)
 [![Lấy API Key Giọng AI Miễn Phí](https://img.shields.io/badge/🎙️_Lấy_API_Key_Giọng_AI_Miễn_Phí-2563EB?style=for-the-badge)](https://aistudio.google.com/apikey)
@@ -44,7 +44,7 @@
 
 ### 🛠️ Công cụ cho người mê đọc
 - **Quét lỗi AI trong Từ điển thay thế:** Tự động phát hiện và gợi ý lọc quảng cáo, chữ rác lặp chương, lỗi font để bạn duyệt chọn nhanh mà không làm thay đổi tệp sách gốc.
-- **Dịch song ngữ & Đọc liên tục:** Dịch sách Anh/Trung với 3 chế độ **Bản gốc / Song ngữ / Chỉ tiếng Việt**, tự dịch trước chương kế tiếp để nghe tiếng Việt liền mạch.
+- **Dịch song ngữ & Làm mượt Convert (Pro):** Dịch sách Anh/Trung với 3 chế độ **Bản gốc / Song ngữ / Chỉ tiếng Việt**, tích hợp **Làm mượt Convert 2 tầng** (lọc nhanh offline khóa tên nhân vật + AI biên tập theo 6 thể loại, tự gối trước 1 chương và TTS đọc trực tiếp bản mượt).
 - **Highlight, Ghi chú & Từ điển phát âm:** Tô sáng 5 màu, lưu ghi chú theo sách và tùy chỉnh cách đọc tên nhân vật cho giọng đọc.
 - **Trợ lý AI X-Ray & Tóm tắt:** Tóm tắt nhanh chương trước và giải thích nhân vật không tiết lộ trước nội dung.
 - **Thống kê & AI Tối ưu hạn mức Key:** Theo dõi thời gian đọc, chuỗi ngày liên tiếp, biểu đồ tiêu hao API, hiệu quả Cache và trợ lý AI gợi ý tiết kiệm lượt key (chạy 0 lượt TTS cho **Kiendle Pro**).
@@ -68,7 +68,7 @@
 
 ## 📋 Lịch sử phiên bản & Cộng đồng
 
-- Xem chi tiết thay đổi của **v2.51.6** và các phiên bản trước tại **[CHANGELOG.md](CHANGELOG.md)** hoặc mục **[GitHub Releases](https://github.com/dearboy9x9/Kiendle-Releases/releases)**.
+- Xem chi tiết thay đổi của **v2.51.7** và các phiên bản trước tại **[CHANGELOG.md](CHANGELOG.md)** hoặc mục **[GitHub Releases](https://github.com/dearboy9x9/Kiendle-Releases/releases)**.
 - Cộng đồng & Hỗ trợ trực tiếp: **[Nhóm Zalo Kiendle](https://zalo.me/g/cfewffjiyf6xyd7vh0xs)** • **[Fanpage Facebook Kiendle](https://www.facebook.com/profile.php?id=61597892941159)** • **[Nhắn tin Messenger](https://m.me/61597892941159)**.
 
 ## 📜 Bản quyền & Ghi chú

@@ -2,6 +2,14 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.51.7 — Làm mượt Convert 2 tầng (Pro), Full màn hình đọc sách & Chống kẹt phát nền phân vai
+- **Mới (Kiendle Pro):** Ra mắt **Làm mượt Convert** ngay trong bảng **Dịch chương & Song ngữ** với 2 tầng thông minh: lọc nhanh câu ngược và trợ từ thừa hoàn toàn offline (khóa cứng tên nhân vật, hỗ trợ nhập/xuất từ điển `.json` và `Names.txt`) kết hợp AI biên tập theo 6 thể loại (dùng riêng 500 lượt văn bản/ngày, không trừ lượt đọc giọng nói).
+- **Mới:** Tự động ước lượng số chương làm mượt còn lại trong ngày, hiển thị thanh tiến trình kèm phần trăm và đồng hồ đếm giây thực tế, tự làm mượt gối đầu đúng 1 chương kế tiếp và để giọng đọc TTS đọc thẳng bản mượt trên mọi nguồn giọng; khi chưa có key sẽ tự lọc nhanh offline kèm nút thêm key miễn phí 1 chạm.
+- **Cải thiện:** Mở rộng không gian đọc toàn màn hình bằng cách bỏ thanh tiêu đề lặp trên đỉnh trang và thu gọn lề trên an toàn tránh tai thỏ cho cả chế độ Lật trang lẫn Cuộn dọc.
+- **Cải thiện:** Cân đối chiều cao 2 thẻ chọn chế độ **Đọc phân vai** kèm nhãn **Khuyên dùng**, thêm hiệu ứng mờ mép phải cho các hàng chọn giọng cuộn ngang, thu gọn nút nghe thử giọng Gemini về 1 dòng và thống nhất cách viết chữ thường **key** toàn ứng dụng.
+- **Sửa lỗi:** Khắc phục triệt để lỗi kẹt phát nền ở cuối đoạn khi nghe **Gemini phân vai tiết kiệm** lúc tắt màn hình, giữ chuyển đoạn/chuyển chương tuần tự không nhảy cóc và bổ sung cơ chế tự phát hiện kẹt cuối đoạn.
+- **Sửa lỗi:** Lọc sạch lỗi lặp tiền tố **Chương** nhiều lớp (ví dụ `Chương 36: 34. Chương 33: ...`) đồng nhất trên màn đọc sách, Mục lục, thông báo phát nhạc và xuất sách nói.
+
 ## v2.51.6 — Highlight chuyển mờ Theo dòng, Thống kê & AI Tối ưu Key, Trung tâm Trợ giúp & Chuẩn hóa 3 vai Beta
 - **Mới:** Nâng cấp tô sáng khi nghe đọc với chế độ mặc định **Theo dòng** (tô sáng đúng dòng hiển thị thật trên màn hình kèm hiệu ứng mờ chuyển êm) và thêm hiệu ứng chuyển mờ cho **Theo đoạn** trên cả Cuộn dọc lẫn Lật trang, tự dừng hẳn khi tắt màn hình để tiết kiệm pin.
 - **Mới:** Ra mắt tab **Hạn mức AI** trong màn **Thống kê** với biểu đồ tiêu hao theo ngày, chỉ số hiệu quả Cache (miễn phí cho tất cả) cùng bảng **Top truyện dùng nhiều API** và **Trợ lý AI gợi ý tiết kiệm key** (0 lượt TTS) cho **Kiendle Pro**.
