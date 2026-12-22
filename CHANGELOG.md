@@ -2,6 +2,14 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.51.6 — Highlight chuyển mờ Theo dòng, Thống kê & AI Tối ưu Key, Trung tâm Trợ giúp & Chuẩn hóa 3 vai Beta
+- **Mới:** Nâng cấp tô sáng khi nghe đọc với chế độ mặc định **Theo dòng** (tô sáng đúng dòng hiển thị thật trên màn hình kèm hiệu ứng mờ chuyển êm) và thêm hiệu ứng chuyển mờ cho **Theo đoạn** trên cả Cuộn dọc lẫn Lật trang, tự dừng hẳn khi tắt màn hình để tiết kiệm pin.
+- **Mới:** Ra mắt tab **Hạn mức AI** trong màn **Thống kê** với biểu đồ tiêu hao theo ngày, chỉ số hiệu quả Cache (miễn phí cho tất cả) cùng bảng **Top truyện dùng nhiều API** và **Trợ lý AI gợi ý tiết kiệm key** (0 lượt TTS) cho **Kiendle Pro**.
+- **Mới:** Bổ sung **Trung tâm Trợ giúp & Hỗ trợ** 2 tầng ngay trong ứng dụng gồm sổ tay **FAQ offline 100%** có tìm kiếm nhanh và lối tắt 1 chạm tới **Nhóm Zalo Cộng đồng**, **Fanpage Facebook**, **Messenger** kèm mẫu báo lỗi tự sao chép.
+- **Cải thiện:** Chuẩn hóa chế độ **Đầy đủ 3 vai** thành **Beta • Chỉ tải trước** (tự phát tạm **Tiết kiệm 2 vai** để nghe ngay không phải đợi nếu chương chưa tải sẵn), sửa triệt để lỗi đảo giọng kể chuyện / Nam–Nữ và siết mức dùng lượt key khi tải trước.
+- **Cải thiện:** Căn chỉnh gọn đẹp thẻ **Đang đọc gần đây**, thêm hiệu ứng mờ mép phải cho thanh lọc Trang chủ và tự ngắt từ đẹp cho tên sách liền chữ trên lưới 4 cột.
+- **Sửa lỗi:** Bỏ lặp tiêu đề chương ở dòng thứ 2 trên thông báo phát nhạc và màn hình khóa (chỉ hiển thị gọn **Tên sách • Nguồn giọng**).
+
 ## v2.51.5 — Hỗ trợ Gemini API Key mới (`AQ....`), Mượt hóa thoát màn đọc & Sửa lỗi tải gối đầu
 - **Mới:** Hỗ trợ đầy đủ cả hai định dạng **Gemini API Key** mới (`AQ....`) và cũ (`AIza...`) khi dán nhanh từ bộ nhớ tạm, nhập hàng loạt hoặc kiểm tra key trên toàn ứng dụng.
 - **Cải thiện:** Làm gọn màn **Xuất Sách nói & Gói KDLPack** (tách rõ nhóm **Nguồn giọng** và **Định dạng xuất**, bổ sung giải thích gói **`.kdlpack`**, rút gọn nút **Tách từng chương** không còn cắt chữ).

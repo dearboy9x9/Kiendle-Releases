@@ -1,9 +1,11 @@
 # Kiendle — Đọc Sách, Truyện Tranh & Nghe Sách Nói AI cho Android
 
-> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.51.5)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
+> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.51.6)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
 
 [![Tải APK mới nhất](https://img.shields.io/github/v/release/dearboy9x9/Kiendle-Releases?label=T%E1%BA%A2I%20APK%20M%E1%BB%9AI%20NH%E1%BA%A4T&color=E65100&style=for-the-badge)](https://github.com/dearboy9x9/Kiendle-Releases/releases/latest)
 [![Lấy API Key Giọng AI Miễn Phí](https://img.shields.io/badge/🎙️_Lấy_API_Key_Giọng_AI_Miễn_Phí-2563EB?style=for-the-badge)](https://aistudio.google.com/apikey)
+[![Nhóm Zalo Cộng đồng](https://img.shields.io/badge/💬_Nhóm_Zalo_Cộng_Đồng-0068FF?style=for-the-badge)](https://zalo.me/g/cfewffjiyf6xyd7vh0xs)
+[![Fanpage Facebook](https://img.shields.io/badge/📘_Fanpage_Kiendle-1877F2?style=for-the-badge)](https://www.facebook.com/profile.php?id=61597892941159)
 
 ---
 
@@ -30,7 +32,7 @@
 ### 🎙️ Nghe sách nói AI tiếng Việt
 - **Giọng AI Gemini 3.8 Tự động & Edge TTS miễn phí:** Chất giọng **Tự động** chọn phong cách kể phù hợp theo từng thể loại sách, hỗ trợ đầy đủ cả **Gemini API Key `AIza...` lẫn `AQ....`**, đi kèm giọng **Edge TTS** (Hoài My, Nam Minh) nghe ngay không cần API Key.
 - **Đọc phân vai Edge TTS miễn phí không giới hạn:** Tự tách lời kể và hội thoại Kể / Nam / Nữ với từ điển nhân vật 1 chạm hoàn toàn miễn phí trên **Edge TTS** (**Gemini 3.8 Phân vai** và **Tùy chỉnh giọng đọc** thuộc **Kiendle Pro**).
-- **Highlight Karaoke từng chữ:** Tô sáng khớp từng từ theo 3 chế độ (**Theo đoạn / Nền kép / Chỉ từng chữ**) đẹp rõ trên cả 7 nền đọc và tự động nhảy đúng vị trí đang nghe mỗi khi quay lại ứng dụng.
+- **Highlight chuyển mờ êm mắt Theo dòng / Theo đoạn / Từng chữ:** Mặc định tô sáng **Theo dòng** hiển thị thật trên màn hình với hiệu ứng mờ chuyển êm (~220ms) trên cả 7 nền đọc, tự dừng hẳn khi tắt màn hình để tiết kiệm pin và tự nhảy đúng vị trí đang nghe mỗi khi quay lại ứng dụng.
 - **Gói sách nói `.kdlpack` & Xuất Audio linh hoạt:** Đóng gói trọn bộ sách gốc, toàn bộ audio chương đã tải và từ điển vào 1 tệp **`.kdlpack`** duy nhất để chia sẻ sang máy khác có Kiendle đọc và nghe khớp chữ ngay không tốn lượt tải lại; đồng thời hỗ trợ xuất **MP3 / M4A / M4B (Mục lục)** và lưu trữ 2 tầng thông minh.
 - **Nghe nền bền bỉ & Hẹn giờ ngủ:** Phát ổn định khi tắt màn hình, tua ±10 giây trên màn hình khóa/tai nghe và hẹn giờ theo phút hoặc kết thúc chương.
 
@@ -45,6 +47,8 @@
 - **Dịch song ngữ & Đọc liên tục:** Dịch sách Anh/Trung với 3 chế độ **Bản gốc / Song ngữ / Chỉ tiếng Việt**, tự dịch trước chương kế tiếp để nghe tiếng Việt liền mạch.
 - **Highlight, Ghi chú & Từ điển phát âm:** Tô sáng 5 màu, lưu ghi chú theo sách và tùy chỉnh cách đọc tên nhân vật cho giọng đọc.
 - **Trợ lý AI X-Ray & Tóm tắt:** Tóm tắt nhanh chương trước và giải thích nhân vật không tiết lộ trước nội dung.
+- **Thống kê & AI Tối ưu hạn mức Key:** Theo dõi thời gian đọc, chuỗi ngày liên tiếp, biểu đồ tiêu hao API, hiệu quả Cache và trợ lý AI gợi ý tiết kiệm lượt key (chạy 0 lượt TTS cho **Kiendle Pro**).
+- **Trung tâm Trợ giúp FAQ & Cộng đồng:** Tích hợp sổ tay hỏi đáp 100% offline ngay trong ứng dụng kèm nút mở nhanh Nhóm Zalo và Fanpage hỗ trợ.
 - **Sao lưu & Cập nhật 1 chạm:** Đồng bộ tiến độ đọc, ghi chú, từ điển qua Google Drive và tự kiểm tra bản cập nhật mới ngay trong ứng dụng.
 
 ---
@@ -62,9 +66,10 @@
 
 ---
 
-## 📋 Lịch sử phiên bản
+## 📋 Lịch sử phiên bản & Cộng đồng
 
-- Xem chi tiết thay đổi của **v2.51.5** và các phiên bản trước tại **[CHANGELOG.md](CHANGELOG.md)** hoặc mục **[GitHub Releases](https://github.com/dearboy9x9/Kiendle-Releases/releases)**.
+- Xem chi tiết thay đổi của **v2.51.6** và các phiên bản trước tại **[CHANGELOG.md](CHANGELOG.md)** hoặc mục **[GitHub Releases](https://github.com/dearboy9x9/Kiendle-Releases/releases)**.
+- Cộng đồng & Hỗ trợ trực tiếp: **[Nhóm Zalo Kiendle](https://zalo.me/g/cfewffjiyf6xyd7vh0xs)** • **[Fanpage Facebook Kiendle](https://www.facebook.com/profile.php?id=61597892941159)** • **[Nhắn tin Messenger](https://m.me/61597892941159)**.
 
 ## 📜 Bản quyền & Ghi chú
 
