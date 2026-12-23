@@ -1,6 +1,6 @@
 # Kiendle — Đọc Sách, Truyện Tranh & Nghe Sách Nói AI cho Android
 
-> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.51.8)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
+> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.51.9)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
 
 [![Tải APK mới nhất](https://img.shields.io/github/v/release/dearboy9x9/Kiendle-Releases?label=T%E1%BA%A2I%20APK%20M%E1%BB%9AI%20NH%E1%BA%A4T&color=E65100&style=for-the-badge)](https://github.com/dearboy9x9/Kiendle-Releases/releases/latest)
 [![Lấy API Key Giọng AI Miễn Phí](https://img.shields.io/badge/🎙️_Lấy_API_Key_Giọng_AI_Miễn_Phí-2563EB?style=for-the-badge)](https://aistudio.google.com/apikey)
@@ -32,7 +32,7 @@
 ### 🎙️ Nghe sách nói AI tiếng Việt
 - **Giọng AI Gemini 3.8 Tự động & Edge TTS miễn phí:** Chất giọng **Tự động** chọn phong cách kể phù hợp theo từng thể loại sách, hỗ trợ đầy đủ cả **Gemini API Key `AIza...` lẫn `AQ....`**, đi kèm giọng **Edge TTS** (Hoài My, Nam Minh) nghe ngay không cần API Key.
 - **Đọc phân vai Edge TTS miễn phí không giới hạn:** Tự tách lời kể và hội thoại Kể / Nam / Nữ với từ điển nhân vật 1 chạm hoàn toàn miễn phí trên **Edge TTS** (**Gemini 3.8 Phân vai** và **Tùy chỉnh giọng đọc** thuộc **Kiendle Pro**).
-- **Highlight khớp nhịp Theo dòng / Theo đoạn / Từng chữ:** Tự căn khớp theo khoảng nghỉ giọng đọc thật trên mọi tốc độ `1.0x`–`2.0x`, tô sáng chuyển mờ êm mắt (~220ms) trên cả 7 nền đọc và tự dừng hẳn khi tắt màn hình để tiết kiệm pin.
+- **Highlight khớp nhịp Theo dòng & Theo đoạn:** Tự căn khớp theo khoảng nghỉ giọng đọc thật trên mọi tốc độ `1.0x`–`2.0x`, tô sáng chuyển mờ êm mắt (~220ms) trên cả 7 nền đọc, tự tạm dừng khi tắt màn hình để tiết kiệm pin và tự khớp ngay lập tức khi mở lại ứng dụng.
 - **Gói sách nói `.kdlpack` & Xuất Audio linh hoạt:** Đóng gói trọn bộ sách gốc, toàn bộ audio chương đã tải và từ điển vào 1 tệp **`.kdlpack`** duy nhất để chia sẻ sang máy khác có Kiendle đọc và nghe khớp chữ ngay không tốn lượt tải lại; đồng thời hỗ trợ xuất **MP3 / M4A / M4B (Mục lục)** và lưu trữ 2 tầng thông minh.
 - **Nghe nền bền bỉ & Hẹn giờ ngủ:** Phát ổn định khi tắt màn hình, tua ±10 giây trên màn hình khóa/tai nghe và hẹn giờ theo phút hoặc kết thúc chương.
 
@@ -68,7 +68,7 @@
 
 ## 📋 Lịch sử phiên bản & Cộng đồng
 
-- Xem chi tiết thay đổi của **v2.51.8** và các phiên bản trước tại **[CHANGELOG.md](CHANGELOG.md)** hoặc mục **[GitHub Releases](https://github.com/dearboy9x9/Kiendle-Releases/releases)**.
+- Xem chi tiết thay đổi của **v2.51.9** và các phiên bản trước tại **[CHANGELOG.md](CHANGELOG.md)** hoặc mục **[GitHub Releases](https://github.com/dearboy9x9/Kiendle-Releases/releases)**.
 - Cộng đồng & Hỗ trợ trực tiếp: **[Nhóm Zalo Kiendle](https://zalo.me/g/cfewffjiyf6xyd7vh0xs)** • **[Fanpage Facebook Kiendle](https://www.facebook.com/profile.php?id=61597892941159)** • **[Nhắn tin Messenger](https://m.me/61597892941159)**.
 
 ## 📜 Bản quyền & Ghi chú

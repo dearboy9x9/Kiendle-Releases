@@ -2,6 +2,12 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.51.9 — Sửa triệt để Làm mượt Convert, Gọn Highlight 2 chế độ & Khớp ngay khi mở lại app
+- **Sửa lỗi:** Khóa chặt khớp 1–1 từng đoạn trong **Làm mượt Convert** để triệt tiêu hoàn toàn lỗi nhân đôi nội dung và lệch cặp khi xem chế độ **So sánh**, đồng thời bỏ các quy tắc dễ làm sai nghĩa tiếng Việt.
+- **Sửa lỗi:** Thông suốt chế độ **Văn chương mượt** cho **Làm mượt Convert** chạy ổn định không rơi về lọc nhanh offline, kèm ghi chú rõ mức lượt ngay dưới 2 nút chất lượng.
+- **Cải thiện:** Tối giản kiểu tô sáng khi nghe còn đúng 2 chế độ **Theo dòng** (mặc định) và **Theo đoạn** trên thanh trượt lò xo gọn mượt toàn ứng dụng (tự chuyển người dùng cũ về **Theo dòng**).
+- **Cải thiện:** Tự động khớp lại ngay lập tức đúng dòng, đoạn và trang đang nghe ngay khi bạn quay lại ứng dụng hoặc bật sáng màn hình sau khi nghe nền.
+
 ## v2.51.8 — Highlight Gemini khớp từng đoạn, Sửa Làm mượt Convert, Nạp trước tự động & Quét mượt giao diện
 - **Cải thiện:** Đồng bộ tô sáng khi nghe giọng AI **Gemini 3.8** bám sát đúng nhịp giọng đọc theo từng khoảng nghỉ tự nhiên, diệt triệt để lỗi trễ 1 đoạn và luôn khớp ở mọi tốc độ từ `1.0x` đến `2.0x`.
 - **Cải thiện:** Tự động hóa hoàn toàn cơ chế **Nạp trước giọng AI thích ứng** theo tốc độ nghe, tốc độ mạng và số lượt key còn lại (bỏ các công tắc cấu hình thủ công rườm rà, tự dừng êm khi hết lượt).
