@@ -2,6 +2,11 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.51.10 — Diệt gốc lặp đoạn Làm mượt Convert, Gọn 1 tầng AI nhanh & Link Fanpage mới
+- **Sửa lỗi:** Khắc phục triệt để lỗi **Làm mượt Convert** bị lặp cặp đoạn gốc cùng đoạn mượt hoặc trượt lệch đoạn trên chương mới, đồng thời tự làm mới dữ liệu lưu tạm cũ để hiển thị chuẩn **Bản mượt** 1–1 ngay lập tức.
+- **Cải thiện:** Tối giản **Làm mượt Convert** và **Dịch chương** còn duy nhất 1 tầng AI nhanh, mượt và tiết kiệm (500 lượt/ngày/key) kèm tự lọc nhanh offline khi hết lượt hoặc chưa có key.
+- **Cập nhật:** Chuyển toàn bộ liên kết hỗ trợ **Fanpage Facebook** và **Messenger** sang địa chỉ chính thức mới của Kiendle.
+
 ## v2.51.9 — Sửa triệt để Làm mượt Convert, Gọn Highlight 2 chế độ & Khớp ngay khi mở lại app
 - **Sửa lỗi:** Khóa chặt khớp 1–1 từng đoạn trong **Làm mượt Convert** để triệt tiêu hoàn toàn lỗi nhân đôi nội dung và lệch cặp khi xem chế độ **So sánh**, đồng thời bỏ các quy tắc dễ làm sai nghĩa tiếng Việt.
 - **Sửa lỗi:** Thông suốt chế độ **Văn chương mượt** cho **Làm mượt Convert** chạy ổn định không rơi về lọc nhanh offline, kèm ghi chú rõ mức lượt ngay dưới 2 nút chất lượng.

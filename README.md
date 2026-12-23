@@ -1,11 +1,11 @@
 # Kiendle — Đọc Sách, Truyện Tranh & Nghe Sách Nói AI cho Android
 
-> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.51.9)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
+> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.51.10)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
 
 [![Tải APK mới nhất](https://img.shields.io/github/v/release/dearboy9x9/Kiendle-Releases?label=T%E1%BA%A2I%20APK%20M%E1%BB%9AI%20NH%E1%BA%A4T&color=E65100&style=for-the-badge)](https://github.com/dearboy9x9/Kiendle-Releases/releases/latest)
 [![Lấy API Key Giọng AI Miễn Phí](https://img.shields.io/badge/🎙️_Lấy_API_Key_Giọng_AI_Miễn_Phí-2563EB?style=for-the-badge)](https://aistudio.google.com/apikey)
 [![Nhóm Zalo Cộng đồng](https://img.shields.io/badge/💬_Nhóm_Zalo_Cộng_Đồng-0068FF?style=for-the-badge)](https://zalo.me/g/cfewffjiyf6xyd7vh0xs)
-[![Fanpage Facebook](https://img.shields.io/badge/📘_Fanpage_Kiendle-1877F2?style=for-the-badge)](https://www.facebook.com/profile.php?id=61597892941159)
+[![Fanpage Facebook](https://img.shields.io/badge/📘_Fanpage_Kiendle-1877F2?style=for-the-badge)](https://www.facebook.com/kiendleapp/)
 
 ---
 
@@ -68,8 +68,8 @@
 
 ## 📋 Lịch sử phiên bản & Cộng đồng
 
-- Xem chi tiết thay đổi của **v2.51.9** và các phiên bản trước tại **[CHANGELOG.md](CHANGELOG.md)** hoặc mục **[GitHub Releases](https://github.com/dearboy9x9/Kiendle-Releases/releases)**.
-- Cộng đồng & Hỗ trợ trực tiếp: **[Nhóm Zalo Kiendle](https://zalo.me/g/cfewffjiyf6xyd7vh0xs)** • **[Fanpage Facebook Kiendle](https://www.facebook.com/profile.php?id=61597892941159)** • **[Nhắn tin Messenger](https://m.me/61597892941159)**.
+- Xem chi tiết thay đổi của **v2.51.10** và các phiên bản trước tại **[CHANGELOG.md](CHANGELOG.md)** hoặc mục **[GitHub Releases](https://github.com/dearboy9x9/Kiendle-Releases/releases)**.
+- Cộng đồng & Hỗ trợ trực tiếp: **[Nhóm Zalo Kiendle](https://zalo.me/g/cfewffjiyf6xyd7vh0xs)** • **[Fanpage Facebook Kiendle](https://www.facebook.com/kiendleapp/)** • **[Nhắn tin Messenger](https://m.me/kiendleapp)**.
 
 ## 📜 Bản quyền & Ghi chú
 
