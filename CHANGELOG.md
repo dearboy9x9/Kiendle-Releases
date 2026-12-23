@@ -2,6 +2,13 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.51.8 — Highlight Gemini khớp từng đoạn, Sửa Làm mượt Convert, Nạp trước tự động & Quét mượt giao diện
+- **Cải thiện:** Đồng bộ tô sáng khi nghe giọng AI **Gemini 3.8** bám sát đúng nhịp giọng đọc theo từng khoảng nghỉ tự nhiên, diệt triệt để lỗi trễ 1 đoạn và luôn khớp ở mọi tốc độ từ `1.0x` đến `2.0x`.
+- **Cải thiện:** Tự động hóa hoàn toàn cơ chế **Nạp trước giọng AI thích ứng** theo tốc độ nghe, tốc độ mạng và số lượt key còn lại (bỏ các công tắc cấu hình thủ công rườm rà, tự dừng êm khi hết lượt).
+- **Sửa lỗi:** Tách biệt hoàn toàn **Làm mượt Convert** với **Dịch ngoại ngữ** (chuyển tab không tự chạy AI, bật chế độ này tự tắt chế độ kia), tự gộp dòng dấu câu rớt, chống lặp đoạn và hiển thị thanh điều khiển riêng (**Bản gốc / So sánh / Bản mượt**, **Tắt làm mượt**).
+- **Sửa lỗi:** Chống cắt dòng chữ đầu dưới thanh trạng thái khi đọc **Cuộn dọc**, thay thông báo lỗi sao lưu Google Drive bằng hướng dẫn tiếng Việt dễ hiểu và giữ gợi ý từ **AI Tối ưu hạn mức key** sát thực tế ứng dụng.
+- **Cải thiện:** Làm mượt toàn bộ bộ chọn bằng thanh trượt lò xo, thêm mờ mép ngang cho các hàng thẻ cuộn, dọn gọn thanh tiến trình, hiển thị tên chương đang đọc ngay trên chế độ **Danh sách** Thư viện và chuẩn hóa câu chữ chống cắt chữ ở cỡ chữ lớn.
+
 ## v2.51.7 — Làm mượt Convert 2 tầng (Pro), Full màn hình đọc sách & Chống kẹt phát nền phân vai
 - **Mới (Kiendle Pro):** Ra mắt **Làm mượt Convert** ngay trong bảng **Dịch chương & Song ngữ** với 2 tầng thông minh: lọc nhanh câu ngược và trợ từ thừa hoàn toàn offline (khóa cứng tên nhân vật, hỗ trợ nhập/xuất từ điển `.json` và `Names.txt`) kết hợp AI biên tập theo 6 thể loại (dùng riêng 500 lượt văn bản/ngày, không trừ lượt đọc giọng nói).
 - **Mới:** Tự động ước lượng số chương làm mượt còn lại trong ngày, hiển thị thanh tiến trình kèm phần trăm và đồng hồ đếm giây thực tế, tự làm mượt gối đầu đúng 1 chương kế tiếp và để giọng đọc TTS đọc thẳng bản mượt trên mọi nguồn giọng; khi chưa có key sẽ tự lọc nhanh offline kèm nút thêm key miễn phí 1 chạm.
