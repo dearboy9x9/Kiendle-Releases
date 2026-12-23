@@ -1,6 +1,6 @@
 # Kiendle — Đọc Sách, Truyện Tranh & Nghe Sách Nói AI cho Android
 
-> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.51.10)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
+> 📖 **Ứng dụng đọc ebook & nghe sách nói AI tiếng Việt siêu diễn cảm (v2.51.11)** — Miễn phí 100%, không quảng cáo, không cần tài khoản, mở mượt sách nặng trên mọi máy Android.
 
 [![Tải APK mới nhất](https://img.shields.io/github/v/release/dearboy9x9/Kiendle-Releases?label=T%E1%BA%A2I%20APK%20M%E1%BB%9AI%20NH%E1%BA%A4T&color=E65100&style=for-the-badge)](https://github.com/dearboy9x9/Kiendle-Releases/releases/latest)
 [![Lấy API Key Giọng AI Miễn Phí](https://img.shields.io/badge/🎙️_Lấy_API_Key_Giọng_AI_Miễn_Phí-2563EB?style=for-the-badge)](https://aistudio.google.com/apikey)
@@ -68,11 +68,11 @@
 
 ## 📋 Lịch sử phiên bản & Cộng đồng
 
-- Xem chi tiết thay đổi của **v2.51.10** và các phiên bản trước tại **[CHANGELOG.md](CHANGELOG.md)** hoặc mục **[GitHub Releases](https://github.com/dearboy9x9/Kiendle-Releases/releases)**.
+- Xem chi tiết thay đổi của **v2.51.11** và các phiên bản trước tại **[CHANGELOG.md](CHANGELOG.md)** hoặc mục **[GitHub Releases](https://github.com/dearboy9x9/Kiendle-Releases/releases)**.
 - Cộng đồng & Hỗ trợ trực tiếp: **[Nhóm Zalo Kiendle](https://zalo.me/g/cfewffjiyf6xyd7vh0xs)** • **[Fanpage Facebook Kiendle](https://www.facebook.com/kiendleapp/)** • **[Nhắn tin Messenger](https://m.me/kiendleapp)**.
 
 ## 📜 Bản quyền & Ghi chú
 
-- Chính sách quyền riêng tư: **[PRIVACY.md](PRIVACY.md)** • Báo lỗi / Góp ý: **[GitHub Issues](https://github.com/dearboy9x9/Kiendle-Releases/issues)**.
+- Chính sách quyền riêng tư: **[Chính sách quyền riêng tư](https://dearboy9x9.github.io/Kiendle-Releases/privacy.html)** • Báo lỗi / Góp ý: **[GitHub Issues](https://github.com/dearboy9x9/Kiendle-Releases/issues)**.
 - **Copyright © 2026 Kien (`dearboy9x9`). All Rights Reserved — Personal Use Only.**
 - Mã nguồn và bản cài đặt **Kiendle** được chia sẻ công khai **chỉ phục vụ mục đích sử dụng cá nhân, phi thương mại**. Nghiêm cấm tự ý đóng gói, chỉnh sửa, gắn quảng cáo, thu phí hoặc đăng tải lại lên Google Play, App Store hay bất kỳ kho ứng dụng nào khi chưa có sự đồng ý bằng văn bản của tác giả. Chi tiết xem tại [`LICENSE`](./LICENSE).

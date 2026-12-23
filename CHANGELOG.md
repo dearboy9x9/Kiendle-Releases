@@ -2,6 +2,11 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.51.11 — Tương thích Android 16 & Tối ưu quyền chọn thư mục Google Play
+- **Nâng cấp:** Hỗ trợ đầy đủ **Android 16** giúp ứng dụng vận hành ổn định và đáp ứng chuẩn mới nhất của **Google Play**.
+- **Cải thiện:** Chuyển luồng quét và nạp sách trên bản **Google Play** sang trình chọn thư mục hệ thống an toàn, không cần xin quyền truy cập toàn bộ bộ nhớ máy.
+- **Cập nhật:** Đồng bộ trang **Chính sách quyền riêng tư** trực tuyến và địa chỉ email hỗ trợ chính thức mới của Kiendle.
+
 ## v2.51.10 — Diệt gốc lặp đoạn Làm mượt Convert, Gọn 1 tầng AI nhanh & Link Fanpage mới
 - **Sửa lỗi:** Khắc phục triệt để lỗi **Làm mượt Convert** bị lặp cặp đoạn gốc cùng đoạn mượt hoặc trượt lệch đoạn trên chương mới, đồng thời tự làm mới dữ liệu lưu tạm cũ để hiển thị chuẩn **Bản mượt** 1–1 ngay lập tức.
 - **Cải thiện:** Tối giản **Làm mượt Convert** và **Dịch chương** còn duy nhất 1 tầng AI nhanh, mượt và tiết kiệm (500 lượt/ngày/key) kèm tự lọc nhanh offline khi hết lượt hoặc chưa có key.
