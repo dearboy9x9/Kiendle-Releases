@@ -2,6 +2,13 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.51.12 — Sửa đăng nhập Google Drive, Duyệt thư mục, Đa tài khoản, Sao lưu API Key mã hóa & Phong cách dịch AI
+- **Sửa lỗi:** Hiển thị nguyên nhân và mã lỗi đăng nhập **Google Drive** thật kèm tự dọn phiên kẹt để đăng nhập lại mượt mà.
+- **Mới:** Hỗ trợ duyệt thư mục con trực tiếp trên **Google Drive**, ghim thư mục yêu thích và tìm kiếm theo thư mục hiện tại hoặc toàn bộ Drive.
+- **Mới:** Cho phép thêm và chuyển nhanh nhiều tài khoản **Google Drive** độc lập ngay trong tab **Kho Cloud**.
+- **Mới:** Sao lưu và khôi phục kèm danh sách **Gemini API key** được mã hóa an toàn bằng mật khẩu riêng (passphrase), tương thích hoàn toàn với bản sao lưu cũ.
+- **Mới:** Bổ sung tùy chọn **Phong cách bản dịch AI** (*Giữ nguyên phong cách văn bản gốc* / *Từ vựng hiện đại, dễ hiểu*), preset **Văn học lịch sử / Cổ điển** và ô nhập **Yêu cầu tùy chỉnh** cho bản dịch AI.
+
 ## v2.51.11 — Tương thích Android 16 & Tối ưu quyền chọn thư mục Google Play
 - **Nâng cấp:** Hỗ trợ đầy đủ **Android 16** giúp ứng dụng vận hành ổn định và đáp ứng chuẩn mới nhất của **Google Play**.
 - **Cải thiện:** Chuyển luồng quét và nạp sách trên bản **Google Play** sang trình chọn thư mục hệ thống an toàn, không cần xin quyền truy cập toàn bộ bộ nhớ máy.
