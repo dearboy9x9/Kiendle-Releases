@@ -2,6 +2,13 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.52.0 — Google Drive không giới hạn người dùng, Cụm nút nhanh Trang chính & Sửa lỗi OCR/Trình đọc
+- **Mới:** Chuyển kết nối **Google Drive** sang quyền chọn tệp an toàn (gỡ giới hạn 100 người dùng), bổ sung nút **Chọn sách từ Drive** cho phép chọn nhiều sách cùng lúc và hiển thị rõ lỗi cấu hình tài khoản khi đăng nhập.
+- **Mới:** Tinh gọn cụm nút trên **Trang chính** gồm nút **API** (quản lý key, sao lưu mã hóa mật khẩu & hướng dẫn 3 bước lấy key miễn phí) và nút **Đổi giao diện 1 chạm** có tùy chọn **Theo hệ thống**.
+- **Cải thiện:** Đổi màu nền trực tiếp trong từng đầu sách tự lưu riêng cho cuốn đó và tự khớp lại khi chọn trùng giao diện Trang chính; đặt **Literata** làm phông chữ đọc mặc định.
+- **Cải thiện:** Tích hợp **Quét sách** ngay trong nút **+** ngoài Trang chính, chuẩn hóa nút **Quay lại** luôn về Trang chính trước khi thoát và khóa kéo đóng nhầm khi đang cuộn các bảng tùy chọn.
+- **Mới & Sửa lỗi:** Mở dùng thử miễn phí **1 tháng** tính năng **Làm mượt Convert**, sửa triệt để lỗi treo **Quét rác & sửa lỗi sách** trên PDF OCR, tìm kiếm trực tiếp văn bản OCR kèm xem song song trang PDF gốc và báo trùng khi thêm quy tắc Từ điển.
+
 ## v2.51.12 — Sửa đăng nhập Google Drive, Duyệt thư mục, Đa tài khoản, Sao lưu API Key mã hóa & Phong cách dịch AI
 - **Sửa lỗi:** Hiển thị nguyên nhân và mã lỗi đăng nhập **Google Drive** thật kèm tự dọn phiên kẹt để đăng nhập lại mượt mà.
 - **Mới:** Hỗ trợ duyệt thư mục con trực tiếp trên **Google Drive**, ghim thư mục yêu thích và tìm kiếm theo thư mục hiện tại hoặc toàn bộ Drive.
