@@ -2,6 +2,14 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.52.3 — Đọc & Nghe TTS mượt hơn, Tinh gọn giao diện Sách nói & Cài đặt, Tăng cường bảo mật
+- **Sửa lỗi:** Khắc phục tình trạng bấm nghe TTS lúc đang dịch ngầm trang tiếp theo bị mất bản dịch hoặc treo 0%, đồng thời bắt đầu phát nhanh hơn và tô sáng bám đúng từng đoạn đọc.
+- **Sửa lỗi:** Nhận diện chuẩn ngôn ngữ gốc trên trang PDF scan và gom gọn dấu chấm lửng sách cổ không còn sinh dòng chấm rời.
+- **Sửa lỗi:** Hiển thị đúng thời lượng thực tế trong **Kho Audio** (ẩn mục thời lượng nếu tệp cũ chưa có thông tin thay vì báo `0 phút`) và tự động lọc bỏ truyện tranh khỏi bộ chọn sách của tab **Sách nói**.
+- **Cải thiện:** Thêm khoảng đệm đáy an toàn để thanh nghe thu gọn không còn đè lên dòng chữ cuối trang đọc ở cả giao diện Sáng và Tối.
+- **Cải thiện:** Làm mới hộp thoại **Kiendle Pro** với thanh nút cố định ở đáy chống cắt chữ ở cỡ chữ lớn, rút gọn bảng so sánh còn 6 quyền lợi nổi bật dễ hiểu, ẩn chi tiết kỹ thuật ở mục **Tải ngầm** và gắn nhãn **PRO** rõ ràng cho mức bộ nhớ đệm `150 MB` / `500 MB`.
+- **Bảo mật & Ổn định:** Tự động che ẩn API key và mã xác thực khi sao chép nhật ký lỗi, đồng thời giới hạn dung lượng bộ nhớ đệm tách chương để tránh phình bộ nhớ máy.
+
 ## v2.52.2 — PDF OCR sách scan cổ & Đối chiếu ảnh gốc, Sửa TTS Song ngữ & Đọc MOBI truyện tranh 300MB+
 - **Mới:** Tự động hiển thị ảnh gốc trang PDF khi đọc chế độ OCR gặp trang hình minh họa hoặc trang quá ít chữ (dưới 100 ký tự, giữ dòng chú thích cho TTS), và tự quay lại văn bản OCR khi lật sang trang có chữ bình thường.
 - **Sửa lỗi:** Khắc phục tách câu, ngắt đoạn sai do dấu gạch dưới `_` hoặc dấu gạch nối sách cổ (`xã-hội`, `cơ-cảnh`) và nâng cấp **Làm mượt & Phục chế AI** tự nhận diện dấu gạch nối sách cũ, hàn lại câu bị OCR nhận nhầm thành `.` hoặc `_`.
