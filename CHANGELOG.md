@@ -2,6 +2,12 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.52.1 — Sửa dùng thử Làm mượt Convert, Tách tab Làm mượt & Phục chế AI, Cuộn dọc liền mạch giữa các chương
+- **Sửa lỗi:** Khắc phục dùng thử **Làm mượt Convert 30 ngày** chỉ kích hoạt khi bạn chủ động bấm bắt đầu, đồng bộ quyền dùng thử xuyên suốt, thêm nút dùng thử miễn phí **1 trang/chương** không trừ ngày dùng thử và tự dọn bộ nhớ tạm ngoài cửa sổ 3 chương quanh chương đang đọc (bản Pro giữ toàn bộ).
+- **Mới:** Đổi tên và tách rõ tab **Làm mượt & Phục chế AI** khỏi **Dịch ngoại ngữ**, tự động chuyển đúng tab khi gặp văn bản tiếng Việt hoặc PDF OCR để tránh dịch nhầm.
+- **Mới:** Nâng cấp chế độ đọc **Cuộn dọc liền mạch** nối tiếp mượt mà giữa các chương liền kề mà không bị giật hay nhảy trang khi qua chương mới.
+- **Cải thiện:** Chuẩn hóa giới hạn **Từ điển & Nhân vật** miễn phí tối đa 20 mục/sách (bản Pro không giới hạn và mở khóa tự động trích xuất nhân vật bằng AI).
+
 ## v2.52.0 — Google Drive không giới hạn người dùng, Cụm nút nhanh Trang chính & Sửa lỗi OCR/Trình đọc
 - **Mới:** Chuyển kết nối **Google Drive** sang quyền chọn tệp an toàn (gỡ giới hạn 100 người dùng), bổ sung nút **Chọn sách từ Drive** cho phép chọn nhiều sách cùng lúc và hiển thị rõ lỗi cấu hình tài khoản khi đăng nhập.
 - **Mới:** Tinh gọn cụm nút trên **Trang chính** gồm nút **API** (quản lý key, sao lưu mã hóa mật khẩu & hướng dẫn 3 bước lấy key miễn phí) và nút **Đổi giao diện 1 chạm** có tùy chọn **Theo hệ thống**.
