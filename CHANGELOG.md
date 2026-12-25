@@ -2,6 +2,14 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.52.2 — PDF OCR sách scan cổ & Đối chiếu ảnh gốc, Sửa TTS Song ngữ & Đọc MOBI truyện tranh 300MB+
+- **Mới:** Tự động hiển thị ảnh gốc trang PDF khi đọc chế độ OCR gặp trang hình minh họa hoặc trang quá ít chữ (dưới 100 ký tự, giữ dòng chú thích cho TTS), và tự quay lại văn bản OCR khi lật sang trang có chữ bình thường.
+- **Sửa lỗi:** Khắc phục tách câu, ngắt đoạn sai do dấu gạch dưới `_` hoặc dấu gạch nối sách cổ (`xã-hội`, `cơ-cảnh`) và nâng cấp **Làm mượt & Phục chế AI** tự nhận diện dấu gạch nối sách cũ, hàn lại câu bị OCR nhận nhầm thành `.` hoặc `_`.
+- **Mới:** Thêm nút **Đối chiếu ảnh gốc** trực tiếp trên thanh điều khiển trình đọc PDF OCR, tự chia đôi **Trái / Phải** khi xoay ngang và **Trên / Dưới** khi để dọc, đồng bộ đúng trang đang đọc.
+- **Sửa lỗi:** Đồng bộ khung tô sáng và cuộn tự động TTS ở chế độ **Song ngữ** và **So sánh** bám đúng khối tiếng Việt / bản mượt đang đọc thay vì tô nhầm khối văn bản gốc.
+- **Sửa lỗi:** Chặn TTS tự nhảy về đọc bản gốc tiếng Anh khi sang trang/chương mới chưa kịp dịch — tự chờ và kích dịch trang tiếp theo rồi đọc tiếp bằng tiếng Việt, bảo toàn chế độ Dịch xuyên suốt.
+- **Mới:** Hỗ trợ đọc mượt các tệp **MOBI / AZW3 truyện tranh dung lượng lớn (300–400 MB+)** với cơ chế nạp lười từng trang chống tràn RAM, tự nhận diện chế độ xem truyện tranh (vuốt trang, cuộn dọc, phóng to 2 ngón, lưu đúng trang đang đọc) và trích xuất chuẩn ảnh bìa cùng tên truyện.
+
 ## v2.52.1 — Sửa dùng thử Làm mượt Convert, Tách tab Làm mượt & Phục chế AI, Cuộn dọc liền mạch giữa các chương
 - **Sửa lỗi:** Khắc phục dùng thử **Làm mượt Convert 30 ngày** chỉ kích hoạt khi bạn chủ động bấm bắt đầu, đồng bộ quyền dùng thử xuyên suốt, thêm nút dùng thử miễn phí **1 trang/chương** không trừ ngày dùng thử và tự dọn bộ nhớ tạm ngoài cửa sổ 3 chương quanh chương đang đọc (bản Pro giữ toàn bộ).
 - **Mới:** Đổi tên và tách rõ tab **Làm mượt & Phục chế AI** khỏi **Dịch ngoại ngữ**, tự động chuyển đúng tab khi gặp văn bản tiếng Việt hoặc PDF OCR để tránh dịch nhầm.
