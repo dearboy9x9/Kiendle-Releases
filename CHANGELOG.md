@@ -2,6 +2,13 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.52.4 — Đọc sách nói mượt hơn, Vá PDF/OCR Song song, Nâng cấp Từ điển & Đồng bộ Giao diện Trình đọc
+- **Cải thiện:** Tách luồng tạo giọng nói mượt hơn, tự động xoay vòng API key khi quá hạn phản hồi, khóa chuẩn vị trí tô sáng theo từng đoạn và giữ ổn định khung cuộn dọc khi nghe TTS.
+- **Sửa lỗi:** Khắc phục tràn khung khi phóng to ảnh PDF ở chế độ **Song song**, hết cắt cụt dòng chữ OCR đầu tiên và giữ trang PDF hiển thị rộng dễ cuộn khi đổi bố cục Trên/Dưới ở màn hình ngang.
+- **Sửa lỗi:** Tự động dọn dấu gạch nối sách cổ tiếng Việt (`xã-hội` → `xã hội`) mà vẫn giữ nguyên số/mã (`1945-1954`, `COVID-19`), chuẩn hóa ngoặc kép lỗi (`« ... »`, `< ... <`), đồng bộ bản **Làm mượt AI** sang chế độ Song song và chặn AI ghi lời giải thích vào trang trắng.
+- **Cải thiện:** Quy tắc mới thêm, nhập từ `.txt` hoặc quét lỗi AI trong **Từ điển thay thế câu chữ** tự động nổi lên đầu danh sách kèm xác nhận ngắn; gom **Nhập/Xuất .txt** vào nút menu gọn để không còn bị cắt chữ trên màn hình nhỏ.
+- **Cải thiện:** Nền thanh trên và chân trang đặc chống xuyên chữ, thống nhất một định dạng số trang duy nhất (`Trang X / Y • Z,Z%`), thêm đường kẻ dẫn mắt bên trái **Bản mượt** ở chế độ **So sánh**, tinh gọn từ ngữ bảng **Làm mượt AI**, gập/mở gọn khối **PDF & OCR** và tối ưu thanh điều khiển cùng Menu 3 chấm khi xoay ngang.
+
 ## v2.52.3 — Đọc & Nghe TTS mượt hơn, Tinh gọn giao diện Sách nói & Cài đặt, Tăng cường bảo mật
 - **Sửa lỗi:** Khắc phục tình trạng bấm nghe TTS lúc đang dịch ngầm trang tiếp theo bị mất bản dịch hoặc treo 0%, đồng thời bắt đầu phát nhanh hơn và tô sáng bám đúng từng đoạn đọc.
 - **Sửa lỗi:** Nhận diện chuẩn ngôn ngữ gốc trên trang PDF scan và gom gọn dấu chấm lửng sách cổ không còn sinh dòng chấm rời.
