@@ -2,6 +2,13 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## [2.52.5] — Chuyển chương TTS tức thì, Nâng cấp PDF/OCR & Dịch xuyên trang, Chọn Song song 2 trong 3
+- **Sửa lỗi:** Khắc phục triệt để tình trạng treo khi TTS tự động chuyển sang chương hoặc trang mới, nạp trước sẵn đoạn đầu chương kế tiếp và hiển thị rõ tiến trình đổi key dự phòng.
+- **Cải thiện:** Tự động ưu tiên lớp chữ gốc sẵn có trong tệp PDF mà không ép chạy OCR, tách bạch rõ lỗi mạng/hết lượt với trang trắng (kèm nút **Thử lại** và **OCR Offline**) và không còn bỏ qua trang scan khi nghe TTS.
+- **Mới:** Nâng cấp chế độ **Song song** thành bộ chọn **2 trong 3** độc lập (*Trang PDF gốc*, *Văn bản gốc / OCR*, *Bản dịch / Bản mượt AI*) tự động đảo vị trí khi chọn trùng nguồn khung kia.
+- **Sửa lỗi:** Giữ nguyên chế độ **Dịch** khi lật sang trang mới kèm dịch gối đầu trang tiếp theo, đồng thời tự động thoát chế độ ảnh gốc khi bấm **Dịch** trên PDF.
+- **Cải thiện:** Xóa thanh trạng thái TTS nổi đè góc trên, thu gọn Menu 3 chấm, thêm khoảng đệm đáy chống thanh nghe thu gọn che chữ ở chế độ Song song và báo rõ yêu cầu mật khẩu khi sao lưu kèm Gemini API Key.
+
 ## v2.52.4 — Đọc sách nói mượt hơn, Vá PDF/OCR Song song, Nâng cấp Từ điển & Đồng bộ Giao diện Trình đọc
 - **Cải thiện:** Tách luồng tạo giọng nói mượt hơn, tự động xoay vòng API key khi quá hạn phản hồi, khóa chuẩn vị trí tô sáng theo từng đoạn và giữ ổn định khung cuộn dọc khi nghe TTS.
 - **Sửa lỗi:** Khắc phục tràn khung khi phóng to ảnh PDF ở chế độ **Song song**, hết cắt cụt dòng chữ OCR đầu tiên và giữ trang PDF hiển thị rộng dễ cuộn khi đổi bố cục Trên/Dưới ở màn hình ngang.
