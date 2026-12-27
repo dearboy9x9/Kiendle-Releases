@@ -2,13 +2,20 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
-## [2.52.6] — Vá khóa oan API Key & Mất key khi cập nhật, Mượt highlight Edge TTS, Giữ trang khi xoay & Ấn giữ đọc từ đây
+## v2.52.8 — Preset Giọng đọc AI & Văn phong Pro, Khôi phục & Đồng bộ 2 chiều bền bỉ, Chuẩn Google Play
+- **Preset Giọng đọc AI & Văn phong (Kiendle Pro):** Tặng sẵn 9 mẫu tuyển chọn (5 giọng đọc AI, 4 văn phong dịch/convert), hỗ trợ đặt tên, lưu, đổi tên, xóa và sao lưu đồng bộ theo file JSON.
+- **Khôi phục thư viện bền bỉ hơn:** Chạy nền ổn định ngay cả khi thoát về Thư viện, xử lý lỗi độc lập từng cuốn, đóng hộp thoại tức thì và bảo vệ dữ liệu Cloud khỏi bị máy trống ghi đè khi đồng bộ 2 chiều.
+- **Đồng bộ hạn mức Gemini API Key chính xác:** Key chạm giới hạn `HTTP 429` khi kiểm tra tự cập nhật ngay về `0/10` và tính lại tổng lượt sẵn sàng.
+- **Giao diện sao lưu/chuyển API Key dễ hiểu hơn:** Làm rõ hướng dẫn đặt mật khẩu và chuyển danh sách Key sang máy khác.
+- **Tối ưu bảo mật & chuẩn Google Play:** Tách riêng luồng cài đặt APK theo phiên bản và loại trừ tệp chứa khóa khỏi Android Auto Backup.
+
+## v2.52.6 — Vá khóa oan API Key & Mất key khi cập nhật, Mượt highlight Edge TTS, Giữ trang khi xoay & Ấn giữ đọc từ đây
 - **Sửa lỗi:** Hết tình trạng khóa oan Gemini API Key về `0/10` khi gặp lỗi tạm thời, nâng cấp nút **Kiểm tra** tách bạch Text và giọng đọc kèm nút **Reset trạng thái lượt**, đồng thời giữ nguyên danh sách API Key khi cài đè bản cập nhật.
 - **Sửa lỗi:** Khắc phục triệt để highlight Edge TTS bị giật ngược lên xuống, chốt giọng đọc bám đúng **Bản dịch** khi bấm chuyển trang liên tục và giữ nguyên đúng số trang cùng nguồn **Song song** khi xoay ngang/dọc màn hình.
 - **Mới:** Hỗ trợ **ấn giữ vào bất kỳ đoạn văn nào** trên cả EPUB và PDF (*Văn bản gốc / OCR / Bản dịch*) để mở menu nhanh **Đọc từ đây** và **Sao chép**.
 - **Cải thiện:** Tăng khoảng đệm đáy để thanh nghe thu gọn không còn che dòng cuối chế độ **Song song** (cả dọc lẫn ngang), hiển thị rõ nhãn **Đang đổi key (2/3)...**, trả đúng tên nguồn cũ khi bấm **Để sau** ở hộp thoại Pro và tăng độ rõ màu tô sáng vàng trên nền Sepia khung OCR.
 
-## [2.52.5] — Chuyển chương TTS tức thì, Nâng cấp PDF/OCR & Dịch xuyên trang, Chọn Song song 2 trong 3
+## v2.52.5 — Chuyển chương TTS tức thì, Nâng cấp PDF/OCR & Dịch xuyên trang, Chọn Song song 2 trong 3
 - **Sửa lỗi:** Khắc phục triệt để tình trạng treo khi TTS tự động chuyển sang chương hoặc trang mới, nạp trước sẵn đoạn đầu chương kế tiếp và hiển thị rõ tiến trình đổi key dự phòng.
 - **Cải thiện:** Tự động ưu tiên lớp chữ gốc sẵn có trong tệp PDF mà không ép chạy OCR, tách bạch rõ lỗi mạng/hết lượt với trang trắng (kèm nút **Thử lại** và **OCR Offline**) và không còn bỏ qua trang scan khi nghe TTS.
 - **Mới:** Nâng cấp chế độ **Song song** thành bộ chọn **2 trong 3** độc lập (*Trang PDF gốc*, *Văn bản gốc / OCR*, *Bản dịch / Bản mượt AI*) tự động đảo vị trí khi chọn trùng nguồn khung kia.
