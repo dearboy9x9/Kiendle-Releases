@@ -2,6 +2,12 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.53.0 — Giao diện mới 7 chủ đề, Nghe sách nói mượt và chính xác hơn, Đồng bộ & Sao lưu gọn 3 tầng
+- **Giao diện mới đồng bộ toàn ứng dụng:** Làm mới đồng bộ Thư viện, Trình đọc, Sách nói, Kho Cloud và Cài đặt với 7 chủ đề màu sắc dịu mắt, thanh chuyển tab trượt mượt và thanh điều khiển gọn gàng hơn.
+- **Nghe sách nói chính xác và liền mạch hơn:** Khắc phục triệt để lệch dòng tô sáng khi nghe, sửa lỗi chuyển nhầm sách khi đổi đầu sách nhanh, giữ bộ nhớ đệm đọc ổn định và chuyển chương tuần tự không bỏ sót.
+- **Đọc PDF & xử lý văn bản thông minh hơn:** Hiển thị chuẩn tiêu đề sách PDF tiếng Việt, tự động lọc sạch tiêu đề đầu trang/chân trang lặp lại và xử lý từ viết tắt tự nhiên hơn khi đọc sách nói.
+- **Đồng bộ & Sao lưu gọn gàng 3 tầng:** Gom toàn bộ tùy chọn Google Drive, sao lưu cục bộ và quản lý dữ liệu theo bố cục 3 tầng trực quan, dễ thao tác hơn.
+
 ## v2.52.8 — Preset Giọng đọc AI & Văn phong Pro, Khôi phục & Đồng bộ 2 chiều bền bỉ, Chuẩn Google Play
 - **Preset Giọng đọc AI & Văn phong (Kiendle Pro):** Tặng sẵn 9 mẫu tuyển chọn (5 giọng đọc AI, 4 văn phong dịch/convert), hỗ trợ đặt tên, lưu, đổi tên, xóa và sao lưu đồng bộ theo file JSON.
 - **Khôi phục thư viện bền bỉ hơn:** Chạy nền ổn định ngay cả khi thoát về Thư viện, xử lý lỗi độc lập từng cuốn, đóng hộp thoại tức thì và bảo vệ dữ liệu Cloud khỏi bị máy trống ghi đè khi đồng bộ 2 chiều.
