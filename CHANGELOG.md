@@ -2,6 +2,12 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.54.0 — Trình tạo Quote Card, Sổ Ghi Chú toàn thư viện & Xuất Markdown/TXT, Nghe TTS nền bền bỉ hơn
+- **Sửa lỗi đọc & dịch PDF song ngữ:** Khắc phục lỗi hiển thị khi đọc/dịch PDF song ngữ và đồng bộ chính xác vùng tô sáng theo từng đoạn.
+- **Nâng cấp độ ổn định nghe TTS nền:** Giữ đúng chương khi nghe qua đêm, tự khôi phục mốc khi ngắt kết nối Bluetooth, hết đứng khi tạm dừng lâu, hiển thị `Đoạn X/Y` trên màn hình khóa và nâng thời gian chờ giọng đọc Gemini lên `30s`.
+- **Mới — Trình tạo Quote Card:** Hỗ trợ 2 tỷ lệ `4:5` và `9:16`, đồng bộ 7 chủ đề màu, lưu ảnh trực tiếp vào `Pictures/Kiendle` và chia sẻ 1 chạm.
+- **Mới — Sổ Ghi Chú toàn thư viện:** Tổng hợp toàn bộ ghi chú và tô sáng, tìm kiếm không dấu, lọc theo sách hoặc màu, giữ nguyên vị trí cuộn khi quay lại và xuất sổ ghi chú ra định dạng Markdown (`.md`) hoặc Văn bản (`.txt`).
+
 ## v2.53.0 — Giao diện mới 7 chủ đề, Nghe sách nói mượt và chính xác hơn, Đồng bộ & Sao lưu gọn 3 tầng
 - **Giao diện mới đồng bộ toàn ứng dụng:** Làm mới đồng bộ Thư viện, Trình đọc, Sách nói, Kho Cloud và Cài đặt với 7 chủ đề màu sắc dịu mắt, thanh chuyển tab trượt mượt và thanh điều khiển gọn gàng hơn.
 - **Nghe sách nói chính xác và liền mạch hơn:** Khắc phục triệt để lệch dòng tô sáng khi nghe, sửa lỗi chuyển nhầm sách khi đổi đầu sách nhanh, giữ bộ nhớ đệm đọc ổn định và chuyển chương tuần tự không bỏ sót.
