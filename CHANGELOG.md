@@ -2,6 +2,12 @@
 
 Tổng hợp ngắn gọn các tính năng mới và cải thiện trải nghiệm đọc sách, nghe sách nói.
 
+## v2.55.0 — Trợ lý đọc sách AI, Tra từ theo ngữ cảnh & Flashcard, Đạo diễn giọng đọc biểu cảm & Nghe dịch ổn định
+- **Mới — Trợ lý đọc sách AI chống tiết lộ nội dung:** Tóm tắt nhanh, giải thích chi tiết và hỏi đáp ngay trong trình đọc mà chỉ dựa trên phần sách bạn đã đọc tới.
+- **Mới — Tra từ theo ngữ cảnh, Sổ Từ Vựng & Ôn tập Flashcard:** Chạm tra nghĩa tự nhiên theo đúng mạch văn đang đọc, lưu vào Sổ Từ Vựng toàn thư viện và ôn tập nhanh bằng thẻ Flashcard.
+- **Nâng cấp — Đạo diễn giọng đọc biểu cảm:** Diễn đọc giàu sắc thái theo ngữ cảnh với giọng đọc thống nhất, mượt mà và tự nhiên hơn.
+- **Cải thiện — Nghe sách nói nền & Dịch xuyên trang ổn định hơn:** Tự giữ phiên nghe sau cuộc gọi SIM/Zalo, hiển thị tên sách gọn sạch, khóa chuẩn chế độ dịch khi chuyển trang, lưu bền vững bản dịch đã tạo và đồng bộ chính xác kho âm thanh theo từng chế độ đọc.
+
 ## v2.54.0 — Trình tạo Quote Card, Sổ Ghi Chú toàn thư viện & Xuất Markdown/TXT, Nghe TTS nền bền bỉ hơn
 - **Sửa lỗi đọc & dịch PDF song ngữ:** Khắc phục lỗi hiển thị khi đọc/dịch PDF song ngữ và đồng bộ chính xác vùng tô sáng theo từng đoạn.
 - **Nâng cấp độ ổn định nghe TTS nền:** Giữ đúng chương khi nghe qua đêm, tự khôi phục mốc khi ngắt kết nối Bluetooth, hết đứng khi tạm dừng lâu, hiển thị `Đoạn X/Y` trên màn hình khóa và nâng thời gian chờ giọng đọc Gemini lên `30s`.
